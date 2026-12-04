@@ -1,5 +1,208 @@
 [
   {
+    "id": "9756c4d334f206b12b00cb532fe9468c",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "published": "2026-12-04T07:37:14Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "actively-exploited"
+    ],
+    "severity": "high",
+    "score": 67
+  },
+  {
+    "id": "2c795e3c2796deecdfecd281dce98ab5",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-137848 — A privilege escalation vulnerability in the archiving extension of Zimbra Collab…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137848",
+    "summary": "A privilege escalation vulnerability in the archiving extension of Zimbra Collaboration Suite (ZCS) allows a scoped delegated administrator to create a global administrator. CreateArchiveRequest checks archive-management authority over the source account or calendar resource, but passes the requested archive address, password, class of service and account attributes to LDAP provisioning without the target-domain and attribute checks used by ordinary account creation. A caller with archive-management authority over one source can supply zimbraIsAdminAccount=TRUE and an attacker-chosen password, then authenticate as the resulting global administrator. The extension can also create an otherwise unauthorized target domain. ZCS 10.1.0 through 10.1.21 are affected.",
+    "published": "2026-12-03T13:17:05.597Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "lpe",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 68,
+    "cves": [
+      "CVE-2026-137848"
+    ],
+    "cwe": [
+      "CWE-862"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "40423e35bfcd2cf5b07acc21ef5cf439",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-133005 — Deserialization of Untrusted Data vulnerability in Apache Camel Redis component.…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133005",
+    "summary": "Deserialization of Untrusted Data vulnerability in Apache Camel Redis component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.\n\n\n\ncamel-redis RedisAggregationRepository.doStart() built its Redisson client without setting a codec, so Redisson installed Kryo5Codec with registration not required and a JavaSerializer registered for Throwable, and every value the repository read back from Redis (at route start-up, from the aggregation interval task, and during recovery) was deserialized through unrestricted Kryo instantiation and an unfiltered ObjectInputStream, even with useRecovery=false. An attacker able to write to the Redis store used as the aggregation repository could place a crafted serialized value that leads to remote code execution when a usable gadget chain is present on the classpath. The fixed releases apply a class allow-list to the codec and an ObjectInputFilter on the Java-serialization path.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.",
+    "published": "2026-12-03T13:17:04.2Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "rce",
+      "deserialization",
+      "apache",
+      "watch"
+    ],
+    "severity": "high",
+    "score": 70,
+    "vendors": [
+      "apache"
+    ],
+    "cves": [
+      "CVE-2026-133005"
+    ],
+    "cwe": [
+      "CWE-502"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "8915b3a2fddfe1e81d86beeab4339261",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.6 HIGH] CVE-2026-93644 — A server-side request forgery vulnerability in the OnlyOffice integration of Zim…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93644",
+    "summary": "A server-side request forgery vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows a holder of an editor token to retrieve information from HTTP services reachable by the document server. The downloadas handler accepts an unsigned, attacker-selected source URL for the savefromorigin operation, and the bundled request policy permits private, loopback and metadata destinations. An ordinary mailbox user can obtain a token from an accessible document; an unauthenticated attacker can obtain one from an existing supported public Briefcase document. The attacker can retrieve convertible response content through the public printfile handler without victim interaction. The request is an HTTP GET and does not provide arbitrary request headers or a request body. Depending on the reachable services, the disclosed content can include internal service information or credentials exposed by an unauthenticated endpoint. ZCS 10.1.16 through 10.1.21 are affected.",
+    "published": "2026-12-03T12:18:08.723Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-93644"
+    ],
+    "cwe": [
+      "CWE-863",
+      "CWE-918"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "b0002362113a897719996f43ae1db22a",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.3 CRITICAL] CVE-2026-137834 — A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137834",
+    "summary": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar RESOURCE attendee address. When automatic invitation insertion and Calendar resource/GAL support are enabled, Classic retains the decoded address and inserts it without HTML encoding into the Resources row of the read-only appointment view. The payload executes when the signed-in recipient opens the event, allowing access to mailbox data and authenticated actions as that user. ZCS 10.1.0 through 10.1.21 are affected.",
+    "published": "2026-12-03T12:18:05.853Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "critical-cvss",
+      "xss",
+      "rce"
+    ],
+    "severity": "critical",
+    "score": 83,
+    "cves": [
+      "CVE-2026-137834"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "375aabd1432923073970905d6809c347",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-143228 — In the Linux kernel, the following vulnerability has been resolved:\n\ni40e: xsk: …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143228",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ni40e: xsk: fix multi-buffer XDP_PASS skb construction\n\nWhen AF_XDP ZC receives a multi-buffer frame and the XDP program\nreturns XDP_PASS, i40e_construct_skb_zc() copies frags into a new\nskb. The copy used skb_frag_page() as the memcpy source (page\nmetadata instead of packet data) and passed a virtual address to\n__skb_fill_page_desc_noacc(), which expects a struct page *.\n\nUse skb_frag_address() for the copy, attach frags with\nskb_add_rx_frag() so len/data_len/truesize are updated, and on\ndev_alloc_page() failure free the skb via the shared out path so\nxsk_buff_free() still runs and previously attached pages are\nreleased by kfree_skb.",
+    "published": "2026-12-03T10:18:01.597Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "linux",
+      "watch",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 70,
+    "vendors": [
+      "linux"
+    ],
+    "cves": [
+      "CVE-2026-143228"
+    ],
+    "epss": 0.00209,
+    "epss_percentile": 0.11669,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "dee68a93c3dfa6cb560fd7c0d2e55bdd",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-143156 — In the Linux kernel, the following vulnerability has been resolved:\n\nxprtrdma: s…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143156",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nxprtrdma: serialize unmap_sync with xprt_disconnect\n\nfrwr_unmap_sync() posts LOCAL_INV Work Requests to the QP and waits\nfor the matching CQE. This can race with rpcrdma_xprt_disconnect():\n\n    1. frwr_unmap_sync() samples r_xprt->rx_ep\n    2. rpcrdma_xprt_disconnect() drains the QP\n    3. frwr_unmap_sync() posts LOCAL_INV WRs after the drain\n    4. No CQE arrives, so wait_for_completion() blocks indefinitely\n\nThe hung task appears in the rpciod workqueue:\n\nWorkqueue: rpciod rpc_async_schedule [sunrpc]\n    wait_for_completion()\n    frwr_unmap_sync()\n    xprt_rdma_free()\n    xprt_release()\n\nSerialize synchronous MR invalidation against QP teardown with\nrx_unmap_rwsem. frwr_unmap_sync() holds the read side while it builds\nand submits the LOCAL_INV chain. Disconnect holds the write side across\nQP drain and resource teardown. Drop the read side before waiting so\ndisconnect can drain the submitted Work Requests and deliver their CQEs.\n\nDisconnect can reset a request while frwr_unmap_sync() waits for the\nread side. Recheck rl_registered after acquiring the rwsem and return\nwithout posting if the request has already been reset.\n\nMove the synchronous invalidation completion from the final MR to the\nrequest, whose lifetime covers xprt_rdma_free(). This allows disconnect\nto destroy MRs after draining the QP while frwr_unmap_sync() is still\nwaiting. On a post failure, call rpcrdma_force_disconnect() before\ndropping the read side so the endpoint is not dereferenced after\ndisconnect can run.\n\nfrwr_unmap_async() runs inline from Receive completion processing.\nrpcrdma_xprt_drain() drains the Receive Queue before the Send Queue, so\nasynchronous LOCAL_INV Work Requests are submitted before Send Queue\ndrain. frwr_unmap_sync(), however, runs from xprt_rdma_free() after the\ntransport send lock has been released, so it is not ordered against\ndisconnect.\n\nTested on v7.4-rc1 under pNFS load with repeated data server restarts\nto provoke rapid QP disconnect/reconnect cycling. Without the fix, a\nhung task in frwr_unmap_sync() reproduced twice in six attempts. With\nthe fix, no hang occurred across 200 cycles.\n\nAlso observed on v6.8 and v6.18.34.",
+    "published": "2026-12-03T10:17:50.443Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "critical-cvss",
+      "linux",
+      "watch",
+      "rce"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "linux"
+    ],
+    "cves": [
+      "CVE-2026-143156"
+    ],
+    "epss": 0.00198,
+    "epss_percentile": 0.09953,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
     "id": "c82a93338d6685ed6c826492d77043d2",
     "source": "nvd-recent",
     "source_name": "NVD CVE recent",
@@ -221,6 +424,36 @@
     "attack": {
       "av": "N",
       "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "e5fd4ac79e57450dd0b1d7da90f77c22",
+    "source": "zdi",
+    "source_name": "Zero Day Initiative — Published",
+    "category": "vuln",
+    "title": "ZDI-26-1180: FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability",
+    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1180/",
+    "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-127760.",
+    "published": "2026-12-03T06:00:00Z",
+    "fetched": "2026-12-04T10:42:57.022089896Z",
+    "tags": [
+      "rce",
+      "lpe"
+    ],
+    "severity": "high",
+    "score": 68,
+    "cves": [
+      "CVE-2026-127760"
+    ],
+    "cwe": [
+      "CWE-416"
+    ],
+    "product": "FreeBSD Kernel Resource Limit",
+    "impact": "lpe",
+    "attack": {
+      "av": "L",
+      "pr": "L",
       "ui": "N"
     }
   },
@@ -1314,357 +1547,6 @@
     }
   },
   {
-    "id": "801e62b4ef0c5834e6f47a8cf9798cc9",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-126756 — The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756",
-    "summary": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][<skin>][style]` parameter of the unauthenticated `lsd_ajax_search` AJAX handler. The vulnerability exists because the handler accepts an attacker-controlled numeric style value without a capability check, casts it to a post ID, loads the corresponding `WP_Post`, and passes its `post_content` to `maybe_unserialize()` inside `LSD_Skins::contains_map_link()` with no `allowed_classes` restriction. This makes it possible for unauthenticated attackers to achieve remote code execution by chaining four steps: injecting a `role` attribute via an unescaped `REQUEST_URI` interpolation in `templates/dashboard/auth.php` to obtain a plugin-signed role signature, self-registering a Publisher account using the nopriv-exposed `lsd_register` handler, uploading a polyglot JPEG containing embedded PHP as a listing image and storing a serialized gadget chain verbatim in `post_content`, then triggering deserialization via the search handler to cause the `Illuminate\\View\\View` gadget chain to invoke `PhpEngine::evaluatePath()` and `include` the uploaded JPEG, executing arbitrary PHP code on the server. Exploitation requires that an administrator has published a page containing the `[listdom-dashboard]` shortcode (the default setup step Listdom instructs operators to perform during installation) and that guest registration and profile image upload have not been disabled, both of which are enabled by default.",
-    "published": "2026-12-02T12:17:18.453Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "critical-cvss",
-      "rce",
-      "deserialization",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-126756"
-    ],
-    "cwe": [
-      "CWE-502"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0750623582006b020c8be184572d82d8",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.2 HIGH] CVE-2026-18764 — Zohocorp ManageEngine ADManager Plus version below 8042 was affected by an au…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18764",
-    "summary": "Zohocorp ManageEngine ADManager Plus version below 8042 was affected by an authenticated command injection vulnerability, allowing users with Custom Functions privileges to execute arbitrary system commands.",
-    "published": "2026-12-02T11:17:37.97Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-18764"
-    ],
-    "cwe": [
-      "CWE-77"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
-    "product": "ADManager Plus",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "fdd96e52f281893d6dea679d67c872b2",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-142005 — Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request p…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142005",
-    "summary": "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form, including the legacy password reset pages under /ui/, which are reachable without authentication. An unauthenticated remote attacker can make the server deserialize arbitrary Java objects, which, depending on the classes available on the server's classpath, can lead to remote code execution. The issue is fixed in 15.3.1.",
-    "published": "2026-12-02T11:17:37.843Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-142005"
-    ],
-    "cwe": [
-      "CWE-502"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Wren:AM",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "8501fb2bb4ca5c92540b7834917f590c",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.0 HIGH] CVE-2026-125693 — Zohocorp ManageEngine ADManager Plus version below 8050 was affected by high-…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125693",
-    "summary": "Zohocorp ManageEngine ADManager Plus version below 8050 was affected by high-privilege arbitrary code execution vulnerability in the Orchestration module, allowing execution of arbitrary code through the custom script action.",
-    "published": "2026-12-02T11:17:36.71Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-125693"
-    ],
-    "cwe": [
-      "CWE-94"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "product": "ADManager Plus",
-    "attack": {
-      "av": "N",
-      "pr": "H",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "5c07ecf239da3b5fa3259a3e9931f619",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-125682 — Zohocorp ManageEngine ADManager Plus version below 8043 was affected by an a…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125682",
-    "summary": "Zohocorp ManageEngine ADManager Plus version below 8043 was affected by an authenticated PowerShell command injection vulnerability in the GPO Management module, allowing specially crafted input during the Copy GPO operation to execute arbitrary commands on the server.",
-    "published": "2026-12-02T11:17:36.35Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-125682"
-    ],
-    "cwe": [
-      "CWE-77"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "ADManager Plus",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "8092cb090010eff6db4861d9b77d4190",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.4 HIGH] CVE-2026-81107 — Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, con…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81107",
-    "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
-    "published": "2026-12-02T09:17:13.957Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-81107"
-    ],
-    "epss": 0.00614,
-    "epss_percentile": 0.50798,
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
-    "product": "Dell Secure Connect Gateway - Virtual Edition",
-    "attack": {
-      "av": "L",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "25f42ee73d2c0503c36534b840ef1583",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.2 HIGH] CVE-2026-59378 — Spring Boot applications with Actuator can be vulnerable to an \"Authentication B…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59378",
-    "summary": "Spring Boot applications with Actuator can be vulnerable to an \"Authentication Bypass\" vulnerability when an application\nresource that requires authentication is mapped under the same path used by the health endpoint.\n\n More precisely, an application can be vulnerable when all the following are true:\n\n \n the application is a Jersey-based web application ( spring-boot-starter-jersey ), rather than Spring MVC or WebFlux \n the application has the Actuator dependency on the classpath \n the application has the Spring Security dependency on the classpath, relying on the default security configuration \n the health endpoint is exposed on a path also used by an application-provided resource, either through an additional \n \n health path (for example management.endpoint.health.probes.add-additional-paths=true , or a health group's additional-path ),\nor through management.endpoints.web.base-path=/ \n\n \n the application contributes a JAX-RS resource at that same path which requires authentication \n \n Note that mapping application endpoints under infrastructure endpoints like Actuator's is not recommended by the Spring\nteam, and doing so is likely to interfere with other configurations and cause behavior problems. While the severity for\nthis advisory is high, we expect this setup to rarely occur in production.\n\n This CVE is related to CVE-2026-22731 and CVE-2026-22733, which addressed similar issues.",
-    "published": "2026-12-02T08:17:42.27Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "auth-bypass",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-59378",
-      "CVE-2026-22731",
-      "CVE-2026-22733"
-    ],
-    "epss": 0.0028,
-    "epss_percentile": 0.21927,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
-    "product": "Spring Boot",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "6c3140241febc64b985cf613444d2404",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-131965 — The ActivityPub WordPress plugin before 9.4.4 does not properly validate the rem…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131965",
-    "summary": "The ActivityPub WordPress plugin before 9.4.4 does not properly validate the remote media it caches when displaying comments, allowing unauthenticated users to get PHP files stored in the uploads directory, which could lead to RCE on servers executing PHP files from there.",
-    "published": "2026-12-02T06:17:25.7Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "critical-cvss",
-      "wordpress",
-      "watch",
-      "rce"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-131965"
-    ],
-    "epss": 0.00609,
-    "epss_percentile": 0.50649,
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "ActivityPub WordPress plugin",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "60f40e49ad3f44dd598beaf21f8121a5",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-119067 — The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulne…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119067",
-    "summary": "The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 3.1.0. This is due to missing capability checks on the Uploadcare attachment-registration and cloud-to-local transfer actions. This makes it possible for authenticated attackers, with Subscriber-level access and above, to upload arbitrary files on the affected site's server which may make remote code execution possible.",
-    "published": "2026-12-02T03:16:46.74Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "rce",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "high",
-    "score": 70,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-119067"
-    ],
-    "epss": 0.01363,
-    "epss_percentile": 0.72619,
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Uploadcare File Uploader and Adaptive Delivery",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "2184e03d43101a23f22857328cc08eb3",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-59039 — In IP Multimedia Subsystem, there is a possible memory corruption due to a race …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59039",
-    "summary": "In IP Multimedia Subsystem, there is a possible memory corruption due to a race condition. This could lead to remote code execution with no additional execution privileges needed. User interaction is not needed for exploitation.",
-    "published": "2026-12-01T21:17:21.253Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-59039"
-    ],
-    "epss": 0.00419,
-    "epss_percentile": 0.38163,
-    "cwe": [
-      "CWE-362"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IP Multimedia Subsystem",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "a86433e6f64b04c3d6e84da3986d1318",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-59024 — In impeg2d_dec_i_mb_params of impeg2d_i_pic.c, there is a possible out-of-bounds…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59024",
-    "summary": "In impeg2d_dec_i_mb_params of impeg2d_i_pic.c, there is a possible out-of-bounds write due to a logic error in the code. This could lead to remote code execution with no additional execution privileges needed. User interaction is not needed for exploitation.",
-    "published": "2026-12-01T21:17:19.707Z",
-    "fetched": "2026-12-02T16:54:11.731655668Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-59024"
-    ],
-    "epss": 0.00627,
-    "epss_percentile": 0.51439,
-    "cwe": [
-      "CWE-693",
-      "CWE-787"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "impeg2d_i_pic.c",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
     "id": "5f9dd211b4a0fcfc171c6205e1e49051",
     "source": "bleeping",
     "source_name": "Bleeping Computer",
@@ -2449,174 +2331,5 @@
       "CWE-78"
     ],
     "product": "Mitel MiCollab"
-  },
-  {
-    "id": "58361b10eb7c0a762de7f3801e9d8ab4",
-    "source": "bleeping",
-    "source_name": "Bleeping Computer",
-    "category": "news",
-    "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-    "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-    "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]",
-    "published": "2026-11-24T13:34:23Z",
-    "fetched": "2026-11-25T04:22:53.129175958Z",
-    "tags": [
-      "cisco",
-      "watch",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 67,
-    "vendors": [
-      "cisco"
-    ],
-    "title_ja": "新規シルドゥーツールがAIを活用し、未パッチのLinuxシステムからexploitを防ぐ",
-    "summary_ja": "OpenAIとCiscoが開発したオープンソースLinuxセキュリティツール「Shirudo」は、管理者がパッチを適用・展開するまでにサービスを再起動せずに、一時的なランタイム保護をデプロイして脆弱性の悪用をブロックします。 [...]"
-  },
-  {
-    "id": "e8faf83c47b908cbb9b8f56971844f77",
-    "source": "rapid7",
-    "source_name": "Rapid7 Blog",
-    "category": "research",
-    "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)",
-    "url": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
-    "summary": "OverviewAn unauthenticated attacker can retrieve the session key for an in-progress administrator login to VMware vCenter's directory service. The attacker then uses that key to complete the login without knowing the account's password. The vulnerable interface is exposed through DCE/RPC on TCP port 2012.The issue, tracked as CVE-2026-123890, combines a Secure Remote Password (SRP) session-key getter that is callable before authentication with an RPC context lookup that does not enforce ownership. The context handles use predictable UUIDv1 values. By creating two reference contexts around a pe...",
-    "published": "2026-11-24T13:01:25Z",
-    "fetched": "2026-11-25T04:22:53.129175958Z",
-    "tags": [
-      "vmware",
-      "watch",
-      "rce",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 67,
-    "vendors": [
-      "vmware"
-    ],
-    "cves": [
-      "CVE-2026-123890"
-    ],
-    "title_ja": "Rapid7 Analysis: VMware vCenter SRP 認証回避によるルートへのアクセス (CVE-2026-123890)",
-    "summary_ja": "概要未認証の攻撃者が、VMware vCenter のディレクトリサービスで進行中の管理者ログインのセッションキーを取得できる。攻撃者はそのキーを使ってパスワードを知らなくてもログインを完了できる。脆弱性は TCP ポート 2012 で暴露された DCE/RPC インターフェースを通じて発生する。この問題は CVE-2026-123890 で追跡されており、認証前のSecure Remote Password (SRP) セッションキー取得機能が呼び出せるという点が問題となっている…"
-  },
-  {
-    "id": "4bee19c67ddc620bd14e97cb28c3743c",
-    "source": "zdi",
-    "source_name": "Zero Day Initiative — Published",
-    "category": "vuln",
-    "title": "ZDI-26-1156: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability",
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1156/",
-    "summary": "This vulnerability allows remote attackers to bypass authentication of affected installations of ASUS Control Center Express. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.0. The following CVEs are assigned: CVE-2026-114204.",
-    "published": "2026-11-24T06:00:00Z",
-    "fetched": "2026-11-25T04:22:53.129175958Z",
-    "tags": [
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-114204"
-    ],
-    "cwe": [
-      "CWE-321"
-    ],
-    "product": "ASUS Control Center Express Use of",
-    "impact": "auth-bypass",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "2444b9601efc176df1d1cb8fd279f574",
-    "source": "zdi",
-    "source_name": "Zero Day Initiative — Published",
-    "category": "vuln",
-    "title": "ZDI-26-1155: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability",
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1155/",
-    "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of ASUS Control Center Express. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 10.0. The following CVEs are assigned: CVE-2026-114202.",
-    "published": "2026-11-24T06:00:00Z",
-    "fetched": "2026-11-25T04:22:53.129175958Z",
-    "tags": [
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-114202"
-    ],
-    "cwe": [
-      "CWE-321"
-    ],
-    "product": "ASUS Control Center Express Use of",
-    "impact": "auth-bypass",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "db8ef9715255956c11de1bb3a335c8df",
-    "source": "zdi",
-    "source_name": "Zero Day Initiative — Published",
-    "category": "vuln",
-    "title": "ZDI-26-1154: Oracle Outside In Technology PNG File Parsing Integer Overflow Remote Code Execution Vulnerability",
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1154/",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-91483.",
-    "published": "2026-11-24T06:00:00Z",
-    "fetched": "2026-11-25T04:22:53.129175958Z",
-    "tags": [
-      "oracle",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "vendors": [
-      "oracle"
-    ],
-    "cves": [
-      "CVE-2026-91483"
-    ],
-    "cwe": [
-      "CWE-190"
-    ],
-    "product": "Oracle Outside In Technology PNG File Parsing",
-    "impact": "rce",
-    "attack": {
-      "av": "N",
-      "pr": "",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "a80af20a5cdd7a3c68c19654ec30c916",
-    "source": "zdi",
-    "source_name": "Zero Day Initiative — Published",
-    "category": "vuln",
-    "title": "ZDI-26-1153: Oracle Outside In Technology BMP File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1153/",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-91459.",
-    "published": "2026-11-24T06:00:00Z",
-    "fetched": "2026-11-25T04:22:53.129175958Z",
-    "tags": [
-      "oracle",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "vendors": [
-      "oracle"
-    ],
-    "cves": [
-      "CVE-2026-91459"
-    ],
-    "cwe": [
-      "CWE-787"
-    ],
-    "product": "Oracle Outside In Technology BMP File Parsing",
-    "impact": "rce"
   }
 ]

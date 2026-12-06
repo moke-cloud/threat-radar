@@ -1,5 +1,605 @@
 [
   {
+    "id": "3ad71abde265688f4cd735a4a66f9d1e",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-145676 — LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allow…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145676",
+    "summary": "LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated users to log in as other users by replaying exposed unsalted SHA-256 password hashes. Attackers can retrieve password hashes from the /user/info, /user/update, or /spend/users endpoints and submit them to /v2/login to escalate privileges.",
+    "published": "2026-12-06T01:18:31.74Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "auth-bypass"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-145676"
+    ],
+    "cwe": [
+      "CWE-836"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "cccad8a43084c58aff5ccb5d1b62a517",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-145668 — pyLoad from 0.5.0b3.dev1 before 0.5.0b3.dev102 contains an improper authorizatio…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145668",
+    "summary": "pyLoad from 0.5.0b3.dev1 before 0.5.0b3.dev102 contains an improper authorization vulnerability that allows any authenticated user to verify administrator credentials through the getUserData and get_userdata API endpoints. Attackers holding zero permission bits can brute-force the admin password without lockout, rotating X-Forwarded-For to bypass rate limiting and take over the administrator account.",
+    "published": "2026-12-06T01:18:30.567Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-145668"
+    ],
+    "cwe": [
+      "CWE-863"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "e45ef3db967759050e671202056248c6",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-145614 — MONAI before 1.6.2 contains an arbitrary code execution vulnerability in monai.a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145614",
+    "summary": "MONAI before 1.6.2 contains an arbitrary code execution vulnerability in monai.apps.mmars.load_from_mmar(), which imports and instantiates any callable named by the path and args fields of an untrusted checkpoint's train_conf data without restriction. Attackers can supply a malicious MMAR checkpoint specifying subprocess.Popen with arbitrary arguments, executing commands when it is loaded despite torch.load weights_only=True.",
+    "published": "2026-12-06T01:18:16.593Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-145614"
+    ],
+    "cwe": [
+      "CWE-94"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "dedfb34912da8cb3741dd1ceb1c471d9",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.0 HIGH] CVE-2026-145578 — Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability th…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145578",
+    "summary": "Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute shell commands by crafting Docker network names evaluated by the self-update helper. In the Enterprise edition, users granted networks:create and networks:connect can attach a malicious network to the Dockhand container, executing commands with Docker socket access when an administrator runs self-update.",
+    "published": "2026-12-06T01:18:09.62Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "rce",
+      "docker"
+    ],
+    "severity": "high",
+    "score": 60,
+    "vendors": [
+      "docker"
+    ],
+    "cves": [
+      "CVE-2026-145578"
+    ],
+    "cwe": [
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "fe0f60ffb51b3fca326394ded8044d5c",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 10.0 CRITICAL] CVE-2026-144994 — A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
+    "summary": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
+    "published": "2026-12-05T18:17:13.453Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-144994"
+    ],
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "03ba1f9c806e296c28398a5f6c053a73",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-144993 — A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affec…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993",
+    "summary": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used.",
+    "published": "2026-12-05T17:17:25.827Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-144993"
+    ],
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "f01a7b9218dc91f1ca2890ace21cddb7",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-144991 — A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affec…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
+    "summary": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.",
+    "published": "2026-12-05T17:17:25.487Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-144991"
+    ],
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "748f50e9836e3473d6c1eb9083847a81",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 10.0 CRITICAL] CVE-2026-144990 — A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impac…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
+    "summary": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used.",
+    "published": "2026-12-05T16:18:28.053Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-144990"
+    ],
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "edbbe4364fac5969c3aa2ca60dc559cb",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.6 HIGH] CVE-2026-145558 — WuKongIM 2.0.8-20241129 through 2.2.5-20260422 contains an authentication bypass…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145558",
+    "summary": "WuKongIM 2.0.8-20241129 through 2.2.5-20260422 contains an authentication bypass vulnerability that allows unauthenticated attackers to access manager APIs using a hardcoded default JWT secret. Attackers can forge HS256 tokens signed with secret_wukongim to read message history, enumerate users and connections, and kick connections or migrate slots and channels.",
+    "published": "2026-12-05T14:17:18.987Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "auth-bypass"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-145558"
+    ],
+    "cwe": [
+      "CWE-1394"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "f77caa24b339ed271aee99b8f468ddbd",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-136049 — Weak Authentication vulnerability in ShopApper Mobile App for WooCommerce mobile…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136049",
+    "summary": "Weak Authentication vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce allows Authentication Abuse.This issue affects Mobile App for WooCommerce: from n/a before 0.5.2.",
+    "published": "2026-12-05T14:17:12.77Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-136049"
+    ],
+    "cwe": [
+      "CWE-1390"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "579393e18777bcb6e2625750343abbc3",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.4 CRITICAL] CVE-2026-141060 — Improper Control of Generation of Code ('Code Injection') vulnerability in OnThe…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141060",
+    "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in OnTheGoSystems WooCommerce Multilingual & Multicurrency woocommerce-multilingual allows Code Injection.This issue affects WooCommerce Multilingual & Multicurrency: from n/a before 5.9.2.",
+    "published": "2026-12-05T13:18:21.19Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-141060"
+    ],
+    "cwe": [
+      "CWE-94"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "9e662ef35234fae76b2f220049285d3f",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-137885 — Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force SureDonation…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137885",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force SureDonation &#8211; Donation Forms, Fundraising Campaigns &amp; Donor Management suredonation allows Cross Site Request Forgery.This issue affects SureDonation &#8211; Donation Forms, Fundraising Campaigns &amp; Donor Management: from n/a before 1.7.4.",
+    "published": "2026-12-05T13:18:11.42Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-137885"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "b03b54de87bd6a2b2958380e3e713664",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-142685 — The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
+    "summary": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud()` without any `function_exists()`, `is_callable()`, or allowlist check — a validation step that is present in the widget's own `update()` method in `class-ew-tags.php` but was omitted from the shortcode handler. WordPress core's `wp_generate_tag_cloud()` then executes `call_user_func($args['topic_count_scale_callback'], $tag->count)`, invoking any named PHP function with a taxonomy term's post count as the first integer argument. This makes it possible for unauthenticated attackers to supply `topic_count_scale_callback=wp_set_auth_cookie` and arrange for a taxonomy term whose count matches a target user's ID — such as user ID 1 for the default administrator — causing WordPress to mint and set valid authentication cookies for that account, granting the attacker full administrative access. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.",
+    "published": "2026-12-05T10:17:34.993Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "lpe",
+      "wordpress",
+      "watch"
+    ],
+    "severity": "high",
+    "score": 63,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-142685"
+    ],
+    "cwe": [
+      "CWE-269"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "e31fb2f5836cbd8d4c255cea0693d3c8",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-142640 — The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
+    "summary": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.",
+    "published": "2026-12-05T10:17:34.797Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "lpe",
+      "wordpress",
+      "watch",
+      "rce"
+    ],
+    "severity": "critical",
+    "score": 93,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-142640"
+    ],
+    "cwe": [
+      "CWE-269"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "a36387001572ff29ffc7c8f90d2e52b3",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.4 HIGH] CVE-2026-143442 — In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143442",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix event group bounds\n\nThe dev_type validation can allow values whose derived event group has no\nmatching physical channel pair. d40_allocate_channel() then indexes\nphy_res with j + event_group * 2, and __d40_set_prio_rt() uses the same\ngroup to select priority and realtime registers.\n\nThe physical-mode validation also compares dev_type with the number of\nphysical channels. However, dev_type identifies an event line: DB8500 has\neight physical channels but 64 source and 64 destination event lines. The\nevent group determines which physical channel pair can serve an event, so\nthe physical channel count is not a valid dev_type limit.\n\nReject dev_type values outside the hardware event-group range, remove the\nincorrect physical channel count limit, and stop the physical-channel\nsearch before a partial final channel group can index past phy_res.",
+    "published": "2026-12-05T03:19:56.25Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "linux",
+      "watch",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 70,
+    "vendors": [
+      "linux"
+    ],
+    "cves": [
+      "CVE-2026-143442"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "L",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "572a3aa66e1624f4ab6d069a2796cc0c",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-145359 — MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability i…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145359",
+    "summary": "MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.",
+    "published": "2026-12-04T22:18:17.097Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-145359"
+    ],
+    "cwe": [
+      "CWE-306"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "2e74af1032065279ade1fac8ebf91cd1",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-77526 — FacturaScripts is an open source accounting and invoicing software. From version…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77526",
+    "summary": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() — the unsanitized client-supplied filename — as $destinyName, so an authenticated user submitting a filename containing ../ segments can write the uploaded content to any directory writable by the web-server user, escaping the intended MyFiles/ location. Because the shipped htaccess-sample (the documented production Apache configuration) excludes Dinamic/Assets/ and node_modules/ from the index.php rewrite, files written into those directories are served directly by Apache. Combined with .htaccess not being in BLOCKED_EXTENSIONS, the primitive escalates from arbitrary file write to remote code execution. This issue has been patched in version 2026.3.",
+    "published": "2026-12-04T18:17:39.027Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce",
+      "apache",
+      "watch"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "apache"
+    ],
+    "cves": [
+      "CVE-2026-77526"
+    ],
+    "cwe": [
+      "CWE-22",
+      "CWE-434"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "21d274759781de1768d292931fcb2ceb",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-77456 — OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mD…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77456",
+    "summary": "OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mDL formats. Prior to version 0.9.0, verifyPresentation / verifyAuthorizationResponse return valid: true for presentations that carry no holder proof-of-possession and are not bound to the verifier's nonce. Because the issuer-signed material in a presentation (the SD-JWT issuer JWT + disclosures, or the mDOC issuerSigned structure) is disclosed to every verifier and is not secret, an attacker who observes one presentation — e.g. a malicious or compromised relying party, a logged VP token, or an intercepted response — can replay it to any other verifier using this library and be accepted as the legitimate holder, without ever possessing the holder's private key and without satisfying a fresh nonce. This issue has been patched in version 0.9.0.",
+    "published": "2026-12-04T17:19:59.253Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-77456"
+    ],
+    "cwe": [
+      "CWE-294",
+      "CWE-303",
+      "CWE-345"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "3ecf16e5fc4a60379373431b463b940f",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.0 HIGH] CVE-2026-45263 — FacturaScripts is an open source accounting and invoicing software. Prior to ver…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45263",
+    "summary": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Lib/Export/CSVExport.php::writeData() wraps every cell in the configured delimiter (\") and concatenates without inspecting the first character of the value. Spreadsheet applications interpret a cell that starts with =, +, -, @, \\t, or \\r as a formula. Because FacturaScripts only sanitises HTML metacharacters (< > \" ') on save via Tools::noHtml() (Core/Tools.php:45), the formula prefix characters survive untouched all the way to the export. The downstream consumer is the admin who triggered the export, giving the attacker a reliable handoff: low-priv user plants a payload in any text field that ships in the default list export, admin downloads the CSV (all normal billing/sales/purchasing workflow), and the admin's spreadsheet client runs the formula in the admin's local context. This issue has been patched in version 2026.2.",
+    "published": "2026-12-04T17:19:57.507Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-45263"
+    ],
+    "cwe": [
+      "CWE-1236"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "4b0131486a54276823a60d67a8620080",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-45262 — FacturaScripts is an open source accounting and invoicing software. Prior to ver…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45262",
+    "summary": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Where.php::sqlColumn() exempts any field name that contains both ( and ) from identifier escaping. The two API filter builders (APIModel::getWhereValues and ApiAttachedFiles::getWhereValues) feed the raw request key ($_GET['filter'][$key]) straight into new DataBaseWhere($key, $value, '=', ...). When the model's all() reaches Where::multiSqlLegacy -> Where::sql() -> Where::sqlColumn($key), the parenthesis branch returns the attacker-controlled string unmodified. The string is concatenated into WHERE <attacker> = '<value>', which an attacker can pivot to WHERE (0)UNION SELECT ... FROM users WHERE(nick='admin')-- = 'value', leaking arbitrary columns from any table. This issue has been patched in version 2026.2.",
+    "published": "2026-12-04T17:19:57.307Z",
+    "fetched": "2026-12-06T02:29:15.062384641Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-45262"
+    ],
+    "cwe": [
+      "CWE-89",
+      "CWE-918"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
     "id": "6696b1acae9c3bc7fffa0a4a473f3f31",
     "source": "nvd-recent",
     "source_name": "NVD CVE recent",
@@ -800,328 +1400,6 @@
     }
   },
   {
-    "id": "b0002362113a897719996f43ae1db22a",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.3 CRITICAL] CVE-2026-137834 — A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137834",
-    "summary": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar RESOURCE attendee address. When automatic invitation insertion and Calendar resource/GAL support are enabled, Classic retains the decoded address and inserts it without HTML encoding into the Resources row of the read-only appointment view. The payload executes when the signed-in recipient opens the event, allowing access to mailbox data and authenticated actions as that user. ZCS 10.1.0 through 10.1.21 are affected.",
-    "published": "2026-12-03T12:18:05.853Z",
-    "fetched": "2026-12-04T10:42:57.022089896Z",
-    "tags": [
-      "critical-cvss",
-      "xss",
-      "rce"
-    ],
-    "severity": "critical",
-    "score": 83,
-    "cves": [
-      "CVE-2026-137834"
-    ],
-    "cwe": [
-      "CWE-79"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-    "product": "Classic Web Client",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "375aabd1432923073970905d6809c347",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-143228 — In the Linux kernel, the following vulnerability has been resolved:\n\ni40e: xsk: …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143228",
-    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ni40e: xsk: fix multi-buffer XDP_PASS skb construction\n\nWhen AF_XDP ZC receives a multi-buffer frame and the XDP program\nreturns XDP_PASS, i40e_construct_skb_zc() copies frags into a new\nskb. The copy used skb_frag_page() as the memcpy source (page\nmetadata instead of packet data) and passed a virtual address to\n__skb_fill_page_desc_noacc(), which expects a struct page *.\n\nUse skb_frag_address() for the copy, attach frags with\nskb_add_rx_frag() so len/data_len/truesize are updated, and on\ndev_alloc_page() failure free the skb via the shared out path so\nxsk_buff_free() still runs and previously attached pages are\nreleased by kfree_skb.",
-    "published": "2026-12-03T10:18:01.597Z",
-    "fetched": "2026-12-04T10:42:57.022089896Z",
-    "tags": [
-      "linux",
-      "watch",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 70,
-    "vendors": [
-      "linux"
-    ],
-    "cves": [
-      "CVE-2026-143228"
-    ],
-    "epss": 0.00209,
-    "epss_percentile": 0.11669,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "i40e",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "dee68a93c3dfa6cb560fd7c0d2e55bdd",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-143156 — In the Linux kernel, the following vulnerability has been resolved:\n\nxprtrdma: s…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143156",
-    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nxprtrdma: serialize unmap_sync with xprt_disconnect\n\nfrwr_unmap_sync() posts LOCAL_INV Work Requests to the QP and waits\nfor the matching CQE. This can race with rpcrdma_xprt_disconnect():\n\n    1. frwr_unmap_sync() samples r_xprt->rx_ep\n    2. rpcrdma_xprt_disconnect() drains the QP\n    3. frwr_unmap_sync() posts LOCAL_INV WRs after the drain\n    4. No CQE arrives, so wait_for_completion() blocks indefinitely\n\nThe hung task appears in the rpciod workqueue:\n\nWorkqueue: rpciod rpc_async_schedule [sunrpc]\n    wait_for_completion()\n    frwr_unmap_sync()\n    xprt_rdma_free()\n    xprt_release()\n\nSerialize synchronous MR invalidation against QP teardown with\nrx_unmap_rwsem. frwr_unmap_sync() holds the read side while it builds\nand submits the LOCAL_INV chain. Disconnect holds the write side across\nQP drain and resource teardown. Drop the read side before waiting so\ndisconnect can drain the submitted Work Requests and deliver their CQEs.\n\nDisconnect can reset a request while frwr_unmap_sync() waits for the\nread side. Recheck rl_registered after acquiring the rwsem and return\nwithout posting if the request has already been reset.\n\nMove the synchronous invalidation completion from the final MR to the\nrequest, whose lifetime covers xprt_rdma_free(). This allows disconnect\nto destroy MRs after draining the QP while frwr_unmap_sync() is still\nwaiting. On a post failure, call rpcrdma_force_disconnect() before\ndropping the read side so the endpoint is not dereferenced after\ndisconnect can run.\n\nfrwr_unmap_async() runs inline from Receive completion processing.\nrpcrdma_xprt_drain() drains the Receive Queue before the Send Queue, so\nasynchronous LOCAL_INV Work Requests are submitted before Send Queue\ndrain. frwr_unmap_sync(), however, runs from xprt_rdma_free() after the\ntransport send lock has been released, so it is not ordered against\ndisconnect.\n\nTested on v7.4-rc1 under pNFS load with repeated data server restarts\nto provoke rapid QP disconnect/reconnect cycling. Without the fix, a\nhung task in frwr_unmap_sync() reproduced twice in six attempts. With\nthe fix, no hang occurred across 200 cycles.\n\nAlso observed on v6.8 and v6.18.34.",
-    "published": "2026-12-03T10:17:50.443Z",
-    "fetched": "2026-12-04T10:42:57.022089896Z",
-    "tags": [
-      "critical-cvss",
-      "linux",
-      "watch",
-      "rce"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "linux"
-    ],
-    "cves": [
-      "CVE-2026-143156"
-    ],
-    "epss": 0.00198,
-    "epss_percentile": 0.09953,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "c82a93338d6685ed6c826492d77043d2",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-125689 — An out-of-bounds write vulnerability in TeamViewer Full Client prior to version …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125689",
-    "summary": "An out-of-bounds write vulnerability in TeamViewer Full Client prior to version 15.84 has been identified in the viewer-side frame decoding functionality. A remote attacker may exploit improper validation of attacker-controlled data to write beyond the bounds of an allocated memory buffer. Successful exploitation could result in a crash, memory corruption, or potentially arbitrary code execution. User interaction is required to establish a remote session.",
-    "published": "2026-12-03T09:18:27.78Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-125689"
-    ],
-    "epss": 0.00507,
-    "epss_percentile": 0.4488,
-    "cwe": [
-      "CWE-787"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "product": "TeamViewer Full Client",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "75aca89e47ca8cee6aa09a5180dfdcd5",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-125688 — An out-of-bounds write in the screen-image decoder of TeamViewer Full Client for…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125688",
-    "summary": "An out-of-bounds write in the screen-image decoder of TeamViewer Full Client for Linux prior to version 15.84 allows a remote attacker to corrupt heap memory and potentially execute arbitrary code in the context of the current user. Exploitation requires the user to open a specially crafted session recording (.tvs) file or to connect to an attacker-controlled device in a remote control session.",
-    "published": "2026-12-03T09:18:27.653Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-125688"
-    ],
-    "epss": 0.00507,
-    "epss_percentile": 0.4488,
-    "cwe": [
-      "CWE-787"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "product": "TeamViewer Full Client",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "3668d5e8d240b8445c005be7e1077261",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-59384 — During parallel state execution, the state compiler pickled the __context__ dict…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59384",
-    "summary": "During parallel state execution, the state compiler pickled the __context__ dictionary without validation. Objects with malicious __reduce__ or __getstate__ methods could execute code when pickled. An authenticated attacker who can inject objects into __context__ through state files or custom modules can execute arbitrary code on a Salt master or minion.",
-    "published": "2026-12-03T08:17:39.99Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-59384"
-    ],
-    "epss": 0.00231,
-    "epss_percentile": 0.14956,
-    "cwe": [
-      "CWE-502"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "attack": {
-      "av": "L",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "b1d91f364970a2e96cf93bedbf606dcb",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-47804 — peer_run validated only the minion identity and function name. It did not restri…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47804",
-    "summary": "peer_run validated only the minion identity and function name. It did not restrict the arguments passed to the runner, and function names were matched by prefix. A minion authorized for one runner function can call other functions in the same runner with arbitrary arguments, which can lead to remote code execution on the master.",
-    "published": "2026-12-03T08:17:38.47Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-47804"
-    ],
-    "epss": 0.00622,
-    "epss_percentile": 0.51271,
-    "cwe": [
-      "CWE-863"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "196f802d5c499272cec5cfb13a9488cd",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-142709 — A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted elem…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
-    "summary": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-    "published": "2026-12-03T08:17:36.843Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-142709"
-    ],
-    "epss": 0.03277,
-    "epss_percentile": 0.88807,
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "product": "TRENDnet TEW-821DAP",
-    "attack": {
-      "av": "N",
-      "pr": "H",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0116f40934e09321120a8eaa3c505b82",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-142708 — A flaw has been found in TRENDnet TEW-821DAP 1.12B01. The affected element is th…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142708",
-    "summary": "A flaw has been found in TRENDnet TEW-821DAP 1.12B01. The affected element is the function icp_upload_img of the file /icp_upload_img.cgi of the component Internal Captive Portal. Executing a manipulation of the argument filename can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-    "published": "2026-12-03T08:17:36.653Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-142708"
-    ],
-    "epss": 0.03277,
-    "epss_percentile": 0.88806,
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "product": "TRENDnet TEW-821DAP",
-    "attack": {
-      "av": "N",
-      "pr": "H",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "c99bb45477732b90ecd2b6fcbd672a7d",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-141455 — The WP Event Aggregator: Import Eventbrite events, Meetup events, social events …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
-    "summary": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitization of the atts parameter, where sanitize_text_field() and esc_attr() fail to strip the ']' character, allowing shortcode attribute breakout before do_shortcode() execution. This makes it possible for unauthenticated attackers to execute code on the server. The only authorization gate is a nonce verified via check_ajax_referer(), but that nonce is emitted to every frontend page for anonymous visitors via wp_localize_script, rendering it ineffective as an access control.",
-    "published": "2026-12-03T07:17:24.77Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "critical-cvss",
-      "rce",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-141455"
-    ],
-    "epss": 0.0169,
-    "epss_percentile": 0.77842,
-    "cwe": [
-      "CWE-94"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "WP Event Aggregator",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
     "id": "e5fd4ac79e57450dd0b1d7da90f77c22",
     "source": "zdi",
     "source_name": "Zero Day Initiative — Published",
@@ -1306,223 +1584,6 @@
     ],
     "product": "AOMEI Cyber Backup username",
     "impact": "auth-bypass",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "eefcb8740f4ca4f011a246025f519284",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-85027 — IBM InfoSphere Information Server 11.7.0.0 through 11.7.1.6 could allow a remote…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85027",
-    "summary": "IBM InfoSphere Information Server 11.7.0.0 through 11.7.1.6 could allow a remote authenticated attacker to execute arbitrary code due to improper input validation.",
-    "published": "2026-12-03T04:18:37.957Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-85027"
-    ],
-    "epss": 0.00729,
-    "epss_percentile": 0.55585,
-    "cwe": [
-      "CWE-20"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IBM InfoSphere Information Server",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0a98a2fc5211e86af01bb7f69028c224",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-128876 — IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128876",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
-    "published": "2026-12-03T03:18:43.56Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-128876"
-    ],
-    "epss": 0.00513,
-    "epss_percentile": 0.45301,
-    "cwe": [
-      "CWE-284"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IBM Langflow OSS",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0e770f06b2a8ae4a61e1e072af064e4e",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-128867 — IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call int…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
-    "published": "2026-12-03T03:18:43.417Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-128867"
-    ],
-    "epss": 0.00507,
-    "epss_percentile": 0.44883,
-    "cwe": [
-      "CWE-94"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IBM Langflow OSS",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "9588c01e3c6661f623f5dc4ca24e044a",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-127065 — IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacke…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127065",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.",
-    "published": "2026-12-03T03:18:42.847Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-127065"
-    ],
-    "epss": 0.00772,
-    "epss_percentile": 0.57029,
-    "cwe": [
-      "CWE-94"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IBM Langflow OSS",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "c8d041f3ba4529f48862c33ee0cdd814",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-122088 — IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacke…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122088",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an expression evaluation.",
-    "published": "2026-12-03T03:18:42.56Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-122088"
-    ],
-    "epss": 0.00772,
-    "epss_percentile": 0.57029,
-    "cwe": [
-      "CWE-95"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IBM Langflow OSS",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "ce96baef08bc1d836abaa86d4baa7bab",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-120069 — IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacke…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120069",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denylist bypass allowing code-as-data patterns to evade the check.",
-    "published": "2026-12-03T03:18:41.027Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-120069"
-    ],
-    "epss": 0.00758,
-    "epss_percentile": 0.56568,
-    "cwe": [
-      "CWE-693"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IBM Langflow OSS",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "b84469a6cae3e20777f17ce7d036217f",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-120068 — IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120068",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
-    "published": "2026-12-03T03:18:40.883Z",
-    "fetched": "2026-12-03T21:03:04.010129963Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-120068"
-    ],
-    "epss": 0.00485,
-    "epss_percentile": 0.43469,
-    "cwe": [
-      "CWE-862"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "IBM Langflow OSS",
     "attack": {
       "av": "N",
       "pr": "N",

@@ -1,5 +1,659 @@
 [
   {
+    "id": "5526a7d03951b7c6d54bca651bb2e422",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-111176 — The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111176",
+    "summary": "The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a CLOCK_DESCRIPTION management TLV with CONTAINER_OF() applied to the TLV pointer itself rather than to the container's tlv member. The computed container->clock_desc therefore overlays the received message bytes, and clock_desc->protocol_addr is read directly from attacker-supplied data. tlv_htons() is then applied to protocol_addr->protocol and protocol_addr->addr_len, reading and writing back byte-swapped 16-bit values at an address chosen by the sender.\n\nThe path runs when a boundary clock (CONFIG_PTP_BOUNDARY_CLOCK, two or more ports) forwards a multicast-flagged management message with non-zero boundaryHops to its other ports: ptp_clock_management_msg_process() calls clock_forward_management_msg(), which calls ptp_msg_pre_send() and then ptp_tlv_pre_send(). The target clock identity may be all-ones, and forwarding occurs before the management ID is checked for support. PTP management messages are unauthenticated, and the UDP transport sockets are bound to INADDR_ANY, so any host able to deliver a PTP general message to the device can trigger it.\n\nAn unauthenticated remote attacker can make the device swap bytes at an arbitrary address. An invalid address crashes the device; a chosen address corrupts kernel data such as pointers or lengths, with potential for further compromise. On mainline releases the same defect is largely masked on 32-bit targets by an earlier bug in the receive path. It becomes directly exploitable once the receive-side fix (\"net: ptp: Fix PTP_TLV_TYPE_MANAGEMENT / PTP_MGMT_CLOCK_DESCRIPTION\") is applied without this one, as on v3.7-branch (v3.7.3-rc1). The same commit also fixes a USER_DESCRIPTION parse that stored a pointer inside the received message instead of the container (in-object only on 32-bit targets).",
+    "published": "2026-12-13T05:19:08.85Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-111176"
+    ],
+    "cwe": [
+      "CWE-787",
+      "CWE-843"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "0a16de823d1530d49e65c2be38abf8d3",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 10.0 CRITICAL] CVE-2026-150458 — A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is th…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
+    "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-13T02:18:03.613Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss"
+    ],
+    "severity": "medium",
+    "score": 45,
+    "cves": [
+      "CVE-2026-150458"
+    ],
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "7670ff31788240648742adef491dd5de",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-150457 — A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150457",
+    "summary": "A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown processing of the file /mnt/nand/System/main_app. The manipulation of the argument sta_ssid leads to os command injection. An attack has to be approached locally. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-13T02:18:03.357Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-150457"
+    ],
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "L",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "e308617f9f43cc876b9f79075f71b474",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 10.0 CRITICAL] CVE-2026-150454 — A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. A…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
+    "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-13T02:18:02.543Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss"
+    ],
+    "severity": "medium",
+    "score": 45,
+    "cves": [
+      "CVE-2026-150454"
+    ],
+    "cwe": [
+      "CWE-20"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "5fd6b29cd23163cd5b3e5ad7a9484bbb",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-150703 — The Postiz support bot serves the Postiz community server on Discord. Its admini…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150703",
+    "summary": "The Postiz support bot serves the Postiz community server on Discord. Its administrator commands, its web configuration panel and its billing commands decided who may use them only by asking whether the person held the Administrator permission in the server where the command was run. The bot did not check which server that was, registered its commands in every server it joined, kept one set of settings for all of them, and did not leave servers other than the Postiz one.\n\nAnyone who held the Administrator permission in another server the bot had joined could therefore use every administrator function: change the bot's integrations and settings, add themselves to the billing dashboard's allowed users, and use the billing commands that refund payments and cancel or change subscriptions of Postiz customers.\n\nDiscord applications can be added to any server by anyone unless the application's owner turns off public installation, which is the default for a new application.",
+    "published": "2026-12-12T19:19:47.927Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss"
+    ],
+    "severity": "medium",
+    "score": 45,
+    "cves": [
+      "CVE-2026-150703"
+    ],
+    "cwe": [
+      "CWE-863"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "0581f7b9a0401253174f1d3838a0c745",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-150428 — A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected ele…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
+    "summary": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-12T19:19:46.65Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-150428"
+    ],
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "H",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "303689d8c89b43820ff7a0aa1a022188",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-130877 — A flaw was found in external-secrets-operator. This issue allows privilege escal…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+    "summary": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster administrator privileges.",
+    "published": "2026-12-12T19:19:44.563Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss",
+      "lpe",
+      "rce"
+    ],
+    "severity": "critical",
+    "score": 83,
+    "cves": [
+      "CVE-2026-130877"
+    ],
+    "cwe": [
+      "CWE-200"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "38b79f43e632cc4c4c628f23eb378e31",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+    "published": "2026-12-12T17:50:56Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "breach"
+    ],
+    "severity": "medium",
+    "score": 42
+  },
+  {
+    "id": "7097bc02a67ff86930088339de9318dd",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-150684 — Incus before 7.7.0 contains a privilege escalation vulnerability that allows res…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
+    "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql during startup to gain unrestricted server control.",
+    "published": "2026-12-12T17:19:30.303Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss",
+      "lpe"
+    ],
+    "severity": "medium",
+    "score": 53,
+    "cves": [
+      "CVE-2026-150684"
+    ],
+    "cwe": [
+      "CWE-863"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "691c66b3b9b2b51ddacd79554f81adc4",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-150683 — Incus before 7.7.0 contains an authentication bypass vulnerability that allows r…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
+    "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.",
+    "published": "2026-12-12T17:19:30.11Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss",
+      "auth-bypass"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-150683"
+    ],
+    "cwe": [
+      "CWE-290"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "8ba60bb71dd9c6f5c59ea6575ad0a9e7",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.5 HIGH] CVE-2026-150682 — Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150682",
+    "summary": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted. Clients holding a restricted TLS certificate can renew it through the trust API while another request is in flight, gaining full access to the server and host root.",
+    "published": "2026-12-12T17:19:29.92Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-150682"
+    ],
+    "cwe": [
+      "CWE-863"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "eb009c0b7bb7de445617f465e4907f32",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.5 HIGH] CVE-2026-150681 — Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowP…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150681",
+    "summary": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race. Attackers can rename a profile away and back around a PUT/PATCH to store raw.lxc keys, running commands as root on the host or crashing the daemon.",
+    "published": "2026-12-12T17:19:29.733Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-150681"
+    ],
+    "cwe": [
+      "CWE-367"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "196baaf9d66581c9198780db4e81c3d8",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.3 HIGH] CVE-2026-150680 — OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Comli…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150680",
+    "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Comlink Telehealth module's moduleConfig.php that allows any authenticated user to overwrite telehealth configuration. Attackers can post a modified videoApiUri and registrationUri to redirect telehealth video sessions and capture the clinic's Comlink API credentials.",
+    "published": "2026-12-12T17:19:29.547Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-150680"
+    ],
+    "cwe": [
+      "CWE-862"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "d9c58edd58e948b62eac8a211dd2598b",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-150669 — Nezha Dashboard from 2.1.0 before 2.6.0 contains an incorrect authorization vuln…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150669",
+    "summary": "Nezha Dashboard from 2.1.0 before 2.6.0 contains an incorrect authorization vulnerability in createCron and updateCron that allows personal access token holders to schedule commands without the nezha:cron:exec scope. Attackers with a token scoped only to nezha:cron:write can create or modify cron tasks via POST /api/v1/cron or PATCH /api/v1/cron/{id} to run shell commands on reachable agent servers.",
+    "published": "2026-12-12T17:19:27.387Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-150669"
+    ],
+    "cwe": [
+      "CWE-863"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "b540603a8ca481cb971c7773008daf47",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-150649 — Letta through 0.16.8 contains an insecure default configuration in compose.yaml …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+    "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.",
+    "published": "2026-12-12T17:19:23.55Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss",
+      "postgres"
+    ],
+    "severity": "medium",
+    "score": 45,
+    "vendors": [
+      "postgres"
+    ],
+    "cves": [
+      "CVE-2026-150649"
+    ],
+    "cwe": [
+      "CWE-1392"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "54340fdc1ed3392379208e9347ab0e07",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-150644 — Hanko before 3.2.2 contains a use of default cryptographic key vulnerability tha…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150644",
+    "summary": "Hanko before 3.2.2 contains a use of default cryptographic key vulnerability that allows unauthenticated attackers to take over accounts on deployments that do not set secret_keys. Attackers can forge third-party OAuth state with a chosen redirect_to and code_verifier to capture a victim's hanko_token and redeem it for a session.",
+    "published": "2026-12-12T17:19:22.57Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-150644"
+    ],
+    "cwe": [
+      "CWE-1394"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "c24b36f6c58a7cf26bf6d1131f059fd4",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 10.0 CRITICAL] CVE-2026-150421 — A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. Th…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421",
+    "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-12T17:19:19.91Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "critical-cvss"
+    ],
+    "severity": "medium",
+    "score": 45,
+    "cves": [
+      "CVE-2026-150421"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-306"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "06485335d2ba46b058d6caa366149f91",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-148730 — Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148730",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create mediavine-create allows Cross Site Request Forgery.This issue affects Create: from n/a before 3.2.1.",
+    "published": "2026-12-12T17:19:19.03Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-148730"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "170db3bab0b8eb4b00daffa86e2f7cd8",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+    "published": "2026-12-12T15:16:54Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "low",
+    "score": 27
+  },
+  {
+    "id": "d0768a2047af34668cff81e426b0195d",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+    "published": "2026-12-12T14:10:19Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "low",
+    "score": 27
+  },
+  {
+    "id": "d737e20355fac230043b456ea2486501",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-9020 — The Simple User Registration plugin for WordPress is vulnerable to Privilege Esc…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9020",
+    "summary": "The Simple User Registration plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 6.8 This is due to a missing role validation on the wp_field array before it is passed to wp_insert_user() in WPR_Register::create_user(), allowing the attacker-supplied 'role' key to be accepted without restriction. This makes it possible for unauthenticated attackers to register accounts with arbitrary roles, including administrator, leading to full site compromise.",
+    "published": "2026-12-12T13:19:01.04Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "lpe",
+      "wordpress",
+      "watch"
+    ],
+    "severity": "medium",
+    "score": 48,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-9020"
+    ],
+    "cwe": [
+      "CWE-269"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "a23c50d967d40fc069a224e8e264657f",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-148820 — Cross-Site Request Forgery (CSRF) vulnerability in Extend Themes Kubio AI Page B…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148820",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Extend Themes Kubio AI Page Builder kubio allows Cross Site Request Forgery.This issue affects Kubio AI Page Builder: from n/a through 2.9.5.",
+    "published": "2026-12-12T13:18:59Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-148820"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "df683c0cd23da89de08945e7458d77a9",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-148733 — Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148733",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for WooCommerce – Disco | Dynamic Pricing, Conditions, Bulk, Bundle, BOGO disco allows Cross Site Request Forgery.This issue affects Discount Rules for WooCommerce – Disco | Dynamic Pricing, Conditions, Bulk, Bundle, BOGO: from n/a before 1.4.36.",
+    "published": "2026-12-12T13:18:58.81Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-148733"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "d0938f5a90ed0819a3c95382ecf6c8e6",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-148723 — Cross-Site Request Forgery (CSRF) vulnerability in WP ManageNinja LLC Fluent Boo…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148723",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in WP ManageNinja LLC Fluent Booking fluent-booking allows Cross Site Request Forgery.This issue affects Fluent Booking: from n/a before 2.7.0.",
+    "published": "2026-12-12T13:18:58.45Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-148723"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "4e6da497ab245ed57ad1a876dd7dd174",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-121654 — The Complianz | GDPR/CCPA Cookie Consent plugin for WordPress is vulnerable to u…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121654",
+    "summary": "The Complianz | GDPR/CCPA Cookie Consent plugin for WordPress is vulnerable to unauthenticated Arbitrary File Read in versions up to, and including, 7.5.8 The cookie-blocker output filter scans rendered HTML for images with a regex but allows '|' as a quote delimiter. An unauthenticated user can submit a comment whose author name carries a pipe-quoted carrier URL. When the captured URL contains a google-maps service marker and the unanchored substring maps.googleapis.com/maps/api/staticmap, cmplz_download_to_site() fetches the attacker's server bytes server-side (no MIME check) and cmplz_create_webp() hands them to wp_get_image_editor()->save(image/webp). On an ImageMagick-6 stack with the SVG coder enabled, Imagick decodes the attacker SVG by magic bytes and its <image xlink:href=\"text:/path\"> renders the named local file's text into a web-served .webp, which the unauthenticated attacker then fetches and reads/OCRs. This allows an attacker to read arbitrary files on the server.",
+    "published": "2026-12-12T13:18:57.777Z",
+    "fetched": "2026-12-13T09:12:04.697401237Z",
+    "tags": [
+      "wordpress",
+      "watch"
+    ],
+    "severity": "medium",
+    "score": 40,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-121654"
+    ],
+    "cwe": [
+      "CWE-73"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
     "id": "17c216b8639ab2c1990fad6d50f3f736",
     "source": "nvd-recent",
     "source_name": "NVD CVE recent",
@@ -4592,670 +5246,6 @@
     "attack": {
       "av": "N",
       "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "7d25b30aa8730215e67ccf60ddaa5413",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.9 CRITICAL] CVE-2026-63631 — Kubeflow Model Registry provides a central interface for indexing and managing m…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63631",
-    "summary": "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no kubeflow-userid header, without constraining the source principal or namespace or validating the token. Because the server performs no application-layer authorization, an unprivileged pod in another tenant can use its own ServiceAccount token to read, modify, archive, or remove registered models, versions, and artifacts, including changing a ModelArtifact URI used by serving runtimes. This issue is fixed in0.3.11.",
-    "published": "2026-12-10T19:21:56.28Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-63631"
-    ],
-    "cwe": [
-      "CWE-668",
-      "CWE-862",
-      "CWE-923"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
-    "product": "Kubeflow Model Registry",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "109e29f1a341a71286c8cee4176168ad",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-63007 — Uyuni is an open-source systems management and configuration platform. Prior to …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63007",
-    "summary": "Uyuni is an open-source systems management and configuration platform. Prior to 4.3.92-0, 5.1.28-0, and 5.2.19-0, the public formula.setFormulasOfGroup and formula.getCombinedFormulaDataByServerIds methods exposed through /rpc/api require a session key but omit the object-level organization and permission checks used by sibling formula methods. In java/core/src/main/java/com/redhat/rhn/frontend/xmlrpc/formula/FormulaHandler.java, formula.setFormulasOfGroup accepts an unscoped server-group identifier and can change another organization formula assignments and trigger a pillar refresh for its managed systems. FormulaManager.getCombinedFormulaDataForSystems resolves supplied server identifiers without per-system authorization, allowing formula and Salt pillar data that may contain secrets to be returned across organization boundaries. This issue is fixed in versions 4.3.92-0, 5.1.28-0, and 5.2.19-0.",
-    "published": "2026-12-10T19:21:55.75Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-63007"
-    ],
-    "cwe": [
-      "CWE-639",
-      "CWE-862"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-    "product": "Uyuni",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "238ea9f2ce82007928c5aa29500d48cf",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-55869 — Secure Reliable Transport (SRT) is an open source protocol and technology stack …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55869",
-    "summary": "Secure Reliable Transport (SRT) is an open source protocol and technology stack for reliable, secure, low-latency video transport. Prior to 1.5.6, a stack-based buffer overflow occurs when SRT processes KMREQ and KMRSP control packets during connection setup and key refresh. A remote attacker can send a malformed control packet that crashes an SRT endpoint without valid credentials, a passphrase, or a completed handshake. Senders and receivers in listener, caller, and rendezvous modes are affected; listener endpoints are directly reachable, while attacks against other active modes require observing the session's source and destination addresses, UDP ports, and SRT socket ID and spoofing traffic to the endpoint. This issue is fixed in version 1.5.6.",
-    "published": "2026-12-10T19:21:55.2Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-55869"
-    ],
-    "cwe": [
-      "CWE-121"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "product": "Secure Reliable Transport",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "bf34636af2c573906102bfb299a170cd",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-55868 — Secure Reliable Transport (SRT) is an open source protocol and technology stack …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55868",
-    "summary": "Secure Reliable Transport (SRT) is an open source protocol and technology stack for reliable, secure, low-latency video transport. Prior to 1.5.6, an attacker who can reach a receiver's listening port, or who can observe an active session's source and destination addresses, UDP ports, and SRT socket ID and spoof packets to the receiver, can send a forged KMREQ control message that changes the receiver encryption state from SECURED to BADSECRET. The downgraded receiver accepts unencrypted data in place of the legitimate encrypted stream, enabling stream hijacking, content injection, and interruption of live media. Senders and unencrypted sessions are not affected, and private connectivity, segmentation, and anti-spoofing controls reduce exposure. This issue is fixed in version 1.5.6.",
-    "published": "2026-12-10T19:21:54.99Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-55868"
-    ],
-    "cwe": [
-      "CWE-345"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "product": "Secure Reliable Transport",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "cdb4ca86f3b05768b55ab8f17da9aee5",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-28334 — SolarWinds Web Help Desk was found to be affected by a remote code execution vul…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28334",
-    "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication with admin privileges is required.",
-    "published": "2026-12-10T19:21:49.837Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-28334"
-    ],
-    "cwe": [
-      "CWE-94"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "product": "SolarWinds Web Help Desk",
-    "attack": {
-      "av": "N",
-      "pr": "H",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0a2fa2dd577c5724d9b1c448d7778d0d",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.9 CRITICAL] CVE-2026-28333 — SolarWinds Web Help Desk was found to be affected by a remote code execution vul…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333",
-    "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
-    "published": "2026-12-10T19:21:49.64Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-28333"
-    ],
-    "cwe": [
-      "CWE-749"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "product": "SolarWinds Web Help Desk",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0b3978e436eb8e9cbe3b5302532554d9",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-149811 — A privilege escalation vulnerability exists in multiple versions of OpenNMS Meri…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149811",
-    "summary": "A privilege escalation vulnerability exists in multiple versions of OpenNMS Meridian and Horizon that lets a low-privileged authenticated user whose only role is ROLE_REST run arbitrary code as the OpenNMS service account. Three weaknesses combine: the /rest/groups endpoint applies no role check, so a ROLE_REST user can write attacker-controlled text into a configuration file; a provisioning detector based on BSFDetector reads an operator-supplied file path without confinement and evaluates the file content as a script; and the bundled script engine evaluates expressions embedded in that content. Together these let a ROLE_REST user run commands as the OpenNMS user, who can read the database credentials and the secure credentials keystore and change any configuration file. The fix requires ROLE_ADMIN for group writes and confines the detector to a dedicated script directory.\n\n\n\nThe solution is to upgrade to Meridian 2024.3.16, 2025.0.13, 2026.0.3 and Horizon 37.0.0 or newer. Meridian and Horizon installation instructions state that they are intended for installation within an organization's private networks and should not be directly accessible from the Internet.",
-    "published": "2026-12-10T19:21:48.14Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "rce",
-      "lpe"
-    ],
-    "severity": "high",
-    "score": 68,
-    "cves": [
-      "CVE-2026-149811"
-    ],
-    "cwe": [
-      "CWE-73",
-      "CWE-94",
-      "CWE-862"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "OpenNMS Meridian and Horizon",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "097b8ab70dbfe2682e659f1892065816",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.3 HIGH] CVE-2026-149798 — Sharry 1.9.0 through 1.17.0 contains an authorization bypass vulnerability that …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149798",
-    "summary": "Sharry 1.9.0 through 1.17.0 contains an authorization bypass vulnerability that allows authenticated attackers to modify other accounts' alias members via POST /api/v2/sec/alias/{id}. Attackers who know a victim's alias id can replace its member list with their own account to list, download, edit and delete the victim's shares and files.",
-    "published": "2026-12-10T19:21:47.227Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-149798"
-    ],
-    "cwe": [
-      "CWE-639"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
-    "product": "Sharry",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "a005ca383614cb7f43277c2d03bd9a1f",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-149771 — An authentication bypass vulnerability exists in the bundled Hawtio management c…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149771",
-    "summary": "An authentication bypass vulnerability exists in the bundled Hawtio management console of OpenNMS Meridian and Horizon. The vulnerability affects only installations that have the Hawtio console (the opennms-webapp-hawtio package) installed. The default opennms/horizon open-source container image installs and exposes the Hawtio console. Meridian and other package-based installations include the console only through the optional opennms-webapp-hawtio package, which is not installed by default.\n\n\n\nThe Hawtio web application runs in a separate /hawtio context that the Spring Security filter chain does not cover. Hawtio detects Spring Security on the class path, assumes an external filter protects it, and disables its own login. An unauthenticated remote attacker reaches the Hawtio proxy, obtains a session with any Authorization header value, and gets full JMX access through Jolokia. The attacker installs an OSGi bundle and runs arbitrary code as the OpenNMS service account. The open proxy also reaches services that listen only on the loopback interface, which allows server-side request forgery, for example event injection. The fix adds a Hawtio web descriptor that hides the Spring Security classes from the Hawtio context, so Hawtio enforces its own login.\n\n\n\nThe solution is to upgrade to Meridian 2024.3.16, 2025.0.13, 2026.0.3 and Horizon 37.0.0 or newer. Meridian and Horizon installation instructions state that they are intended for installation within an organization's private networks and should not be directly accessible from the Internet.",
-    "published": "2026-12-10T19:21:46.737Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-149771"
-    ],
-    "cwe": [
-      "CWE-306",
-      "CWE-918"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Hawtio",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "83909012bcd0b288c8531f432e098674",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-145793 — In server mode, pgAdmin 4 can require a second authentication factor after the p…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145793",
-    "summary": "In server mode, pgAdmin 4 can require a second authentication factor after the password. The page that registers and removes second-factor methods, /mfa/register, only required the second factor for GET requests. The POST requests that change the registered methods were never checked. A person who knew a user's password but not the second factor could therefore remove the user's registered methods, or register one of their own: an authenticator secret generated for them, or an email address they chose. Removing the last method also let the session through every page that requires multi-factor authentication, because a user with no registered method is treated as having passed it.\n\nA second path reached the same result without removing anything. The registration step that mails a code stored the code where the validation page, /mfa/validate, accepts it. A session that had passed only the password could mail a code to an address it chose and enter it on the validation page to pass the second factor, and the victim saw no change to their registered methods.\n\nExploitation requires the user's password. The attacker then acts as that user, and can leave a method of their own registered as a backdoor.\n\nThe fix applies the second-factor check to every request to the registration page before it is handled: a session that has not passed the second factor, for a user who has at least one method registered, is sent to the validation page. A user with no registered method can still register one first, which MFA_FORCE_REGISTRATION relies on. Codes sent during registration are kept in a store that the validation page never reads. The fix is effective against password guessing of the second factor only together with the fix that limits failed code attempts, which is shipped in the same release. Desktop mode is not affected.\n\nThis issue affects pgAdmin 4: from 6.3 before 9.20. The lower bound is the first release with multi-factor authentication and was determined by reading the source of each release, not by running it.",
-    "published": "2026-12-10T19:21:09.28Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-145793"
-    ],
-    "cwe": [
-      "CWE-304"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-    "product": "pgAdmin 4",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "2bd4bdd1d31b41f3a3eabd180bd7a5ca",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-145791 — In server mode, pgAdmin restores a plain-format backup file by running psql on i…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145791",
-    "summary": "In server mode, pgAdmin restores a plain-format backup file by running psql on it. Since pgAdmin 4 version 9.11 it starts psql with the \\restrict command, so that the file cannot use psql's meta-commands to run shell commands. psql releases before PostgreSQL 14.24, 15.19, 16.15, 17.11 and 18.6, and every PostgreSQL 13 release including the last one, 13.23, still expand backquotes in the argument of the \\unrestrict command (PostgreSQL CVE-2026-18408). A crafted line in the file therefore ran a shell command before psql rejected the key. Development and pre-release builds of psql 19 are also affected.\n\nA user who may restore to a server in server mode could use this to run commands as the operating system account that runs pgAdmin. Which pgAdmin installations are affected depends on the psql binary that is used, not only on the pgAdmin version. The container images of the affected pgAdmin versions include PostgreSQL 13 client utilities, which will never be fixed, so a restore to a PostgreSQL 13 server used them. Installations that use a package of psql from a fixed release are not affected. Desktop mode is not affected, because the user runs their own file with their own account.\n\nThe fix checks the version of psql before a plain-format restore in server mode and refuses to restore with one that lacks the fix, naming the versions to configure. A psql that reports no minor version, such as a development or release-candidate build, is refused. The PostgreSQL 13 utilities are removed from the container image, and PostgreSQL 13 servers use the default utilities of the newest version.\n\nThe lower bound is the release in which pgAdmin began to rely on the \\restrict command, determined by reading the source of each release, not by running it. Earlier versions used a different check for meta-commands, which this issue does not reach.\n\nThis issue affects pgAdmin 4: from 9.11 before 9.20, when restoring with a psql release listed above.",
-    "published": "2026-12-10T19:21:08.8Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "postgres",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "vendors": [
-      "postgres"
-    ],
-    "cves": [
-      "CVE-2026-145791",
-      "CVE-2026-18408"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "pgAdmin",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "f8a98d66fee7b450e6ae639a11e9bd87",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-145785 — In server mode pgAdmin 4 can require a second authentication factor after the pa…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145785",
-    "summary": "In server mode pgAdmin 4 can require a second authentication factor after the password. The decorator that checks the second factor on HTTP routes was missing from several groups of routes and from the Socket.IO handlers, which checked only that the user had logged in or, for the master password routes and the ERD and Schema Diff connections, not even that. A person who knew a user's password but had not passed the second factor could therefore use these parts of pgAdmin with that user's account:\n\n- The object browser: every route of every object type, about a thousand. The attacker could connect to a server using its saved password, list, create, change and drop database objects, and clear saved passwords.\n- User management, which was protected by the Administrator role check only. With an administrator's password the attacker could create users or change roles and permissions, including a new administrator without a second factor.\n- The master password routes, and the PGD replication dashboard routes from 8.7.\n- The Socket.IO handlers of the PSQL tool, the ERD tool from 6.15, and the Schema Diff tool from 6.16.\n\nAn earlier fix, CVE-2024-4215, added the second-factor check to some HTTP routes but not to these.\n\nExploitation requires the user's password and a server in server mode with multi-factor authentication enabled. The database access needs a saved password on the server. Desktop mode is not affected.\n\nThe fix applies the second-factor check to the object browser base class, so every object type is covered, to the user management, master password and PGD replication routes, and to the Socket.IO handlers. A test walks every route of the application and fails when a route lacks the check and is not on an explained allow-list.\n\nThis issue affects pgAdmin 4: from 6.3 before 9.20. The components started to be affected at 6.3 for the object browser, user management, master password and PSQL, at 6.15 for ERD, at 6.16 for Schema Diff and at 8.7 for the PGD dashboard. The lower bound was determined by reading the source of each release, not by running it.",
-    "published": "2026-12-10T19:21:07.407Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-145785",
-      "CVE-2024-4215"
-    ],
-    "cwe": [
-      "CWE-287",
-      "CWE-304"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "pgAdmin 4",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "caceda4ab7b32764a391c568859a8d6e",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-145783 — In server mode, when kerberos is listed in AUTHENTICATION_SOURCES, pgAdmin 4 log…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145783",
-    "summary": "In server mode, when kerberos is listed in AUTHENTICATION_SOURCES, pgAdmin 4 logs a user in with a Kerberos ticket that the client presents in an Authorization header of the Negotiate scheme. The code that checks the header started from a successful result and replaced it only when the scheme was Negotiate. A login request with no password and an Authorization header of any other scheme, such as Basic or Bearer, was therefore treated as a successful Kerberos authentication, although no ticket was presented or verified. pgAdmin then logged in the account named in the email field of the request.\n\nAn unauthenticated attacker who knows the username of an account could log in as that user, with that user's role, servers and the access that goes with them. In releases before 9.19 the account was found by username alone, so any account could be taken over, including the administrator account created when pgAdmin is first set up. From 9.19 only accounts created through Kerberos can be taken over.\n\nExploitation requires a server in server mode with Kerberos authentication enabled and the username of the target account. Desktop mode is not affected.\n\nThe fix accepts only an Authorization header of the Negotiate scheme with a single token, compared without regard to case, and refuses anything else with the Negotiate challenge, as it does for a request with no header. The only successful result is now one built from a principal that GSSAPI verified. The same check stops a Negotiate header without a token from raising an error.\n\nThis issue affects pgAdmin 4: from 4.30 before 9.20. The lower bound was determined by reading the source of each release, not by running it.",
-    "published": "2026-12-10T19:21:07.053Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "sap",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "vendors": [
-      "sap"
-    ],
-    "cves": [
-      "CVE-2026-145783"
-    ],
-    "cwe": [
-      "CWE-287"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "product": "pgAdmin 4",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0d4fc3481aaffe714bf66bc65ed17c9d",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-140180 — An authorization bypass vulnerability exists in Malcolm's nginx gateway due to i…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140180",
-    "summary": "An authorization bypass vulnerability exists in Malcolm's nginx gateway due to inconsistent URI normalization between the Lua-based role-based access control (RBAC) logic and nginx request processing. The RBAC component improperly processes URI fragments (#) during path normalization, allowing an authenticated user to craft a request that is interpreted differently by authorization checks than by nginx. As a result, an authenticated user with a valid Keycloak account may bypass role restrictions and access functionality intended for privileged roles.",
-    "published": "2026-12-10T19:20:53.4Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-140180"
-    ],
-    "cwe": [
-      "CWE-863"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "d114a26fdfb928a7fb1b865188fe5c15",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-133966 — The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133966",
-    "summary": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.6.4.2 via the 'ns_image_upload' parameter parameter. This is due to the 'elessi_check_ico_ext' filter reclassifying any filename containing the substring '.ico' as a valid image, so files with executable extensions pass validation in the review upload handler. This makes it possible for unauthenticated attackers to execute code on the server. This is only exploitable when the theme's 'Support Upload ICO medias' option is enabled, which is off by default.",
-    "published": "2026-12-10T19:20:33.53Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "wordpress",
-      "watch",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 70,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-133966"
-    ],
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Elessi - WooCommerce AJAX WordPress Theme",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "c4007f4894e80fe0427aed5842d14c46",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-131837 — llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837",
-    "summary": "llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of HTTP requests during the server's sleep transition. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-30902.",
-    "published": "2026-12-10T19:20:27.01Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-131837"
-    ],
-    "cwe": [
-      "CWE-416"
-    ],
-    "cvss_vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "4c032d72c649aa973f15b621713cef98",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.6 HIGH] CVE-2026-131826 — AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability. T…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131826",
-    "summary": "AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability. This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of the username parameter provided to the login endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to construct SQL queries. An attacker can leverage this vulnerability to bypass authentication on the system. Was ZDI-CAN-28930.",
-    "published": "2026-12-10T19:20:22.807Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "sqli",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 68,
-    "cves": [
-      "CVE-2026-131826"
-    ],
-    "cwe": [
-      "CWE-89"
-    ],
-    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
-    "product": "AOMEI Cyber Backup",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "8d4b2a5d527cf6d0ea9981080526b589",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-131823 — AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerabilit…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131823",
-    "summary": "AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability. This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of JWT tokens. The issue results from the use of a hardcoded cryptographic key. An attacker can leverage this vulnerability to escalate privileges to an administrator account. Was ZDI-CAN-27906.",
-    "published": "2026-12-10T19:20:21.48Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "lpe"
-    ],
-    "severity": "medium",
-    "score": 38,
-    "cves": [
-      "CVE-2026-131823"
-    ],
-    "cwe": [
-      "CWE-321"
-    ],
-    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "AOMEI Cyber Backup",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "30883ddf1e187436f7ea60cac425157f",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.3 CRITICAL] CVE-2026-129519 — An authenticated attacker with access to the /extracted-files endpoint and the r…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129519",
-    "summary": "An authenticated attacker with access to the /extracted-files endpoint and the required role can exploit an improper NGINX regex match to redirect proxied requests to an attacker-controlled host and port. The vulnerable location configuration incorrectly treats dotted suffixes appended to /extracted-files as part of the proxied upstream hostname, enabling server-side request forgery (SSRF). Because authentication headers, cookies, and user identity headers are forwarded without being stripped, the attacker can cause sensitive credentials and user context information to be transmitted to the attacker-controlled destination. The issue stems from improper regex anchoring in the NGINX configuration and could allow credential exposure and unauthorized access to downstream services. Fixed in Malcolm v26.11.0.",
-    "published": "2026-12-10T19:20:13.57Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss"
-    ],
-    "severity": "medium",
-    "score": 45,
-    "cves": [
-      "CVE-2026-129519"
-    ],
-    "cwe": [
-      "CWE-441"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "1e2d0b5acd126b33f4c30bc8a19692f5",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-127238 — SolarWinds Web Help Desk was found to be affected by a broken access control vul…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
-    "summary": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
-    "published": "2026-12-10T19:20:10.243Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss"
-    ],
-    "severity": "medium",
-    "score": 45,
-    "cves": [
-      "CVE-2026-127238"
-    ],
-    "cwe": [
-      "CWE-269"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "SolarWinds Web Help Desk",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "88db5b2f0a8e4b5ad09486e4d8402436",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-126961 — Devman OpenCart Google Marketing Tools Extension product_id_key Deserialization …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126961",
-    "summary": "Devman OpenCart Google Marketing Tools Extension product_id_key Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Devman OpenCart Google Marketing Tools. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of the product_id_key parameter. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-31724.",
-    "published": "2026-12-10T19:20:09.607Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce",
-      "deserialization"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-126961"
-    ],
-    "cwe": [
-      "CWE-502"
-    ],
-    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Devman OpenCart Google Marketing Tools",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "fecd366f093d582df539fad8b4006103",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-100284 — Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-b…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100284",
-    "summary": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid parameter of the cgi_SNMPv3_delete_one_record and cgi_get_SNMPv3_one_record commands, the ip parameter of the cgi_set_SNMP_v2 command, and the data parameter of the cgi_SNMPv3_modify_one_record and cgi_set_SNMPv3_one_record commands. My Cloud OS 3 is no longer supported.",
-    "published": "2026-12-10T19:19:51.913Z",
-    "fetched": "2026-12-11T10:58:09.128795689Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-100284"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Western Digital My Cloud OS",
-    "attack": {
-      "av": "N",
-      "pr": "N",
       "ui": "N"
     }
   },
@@ -11465,47 +11455,5 @@
     "severity": "medium",
     "score": 30,
     "title_ja": "ISC Stormcast 2026年12月4日（金） https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)"
-  },
-  {
-    "id": "5a5d4c749207f6dc6bac154a756b2118",
-    "source": "jpcert-wr",
-    "source_name": "JPCERT/CC 全フィード",
-    "category": "advisory",
-    "title": "JVN: TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
-    "url": "https://jvn.jp/vu/JVNVU93684101/",
-    "summary": "TP-Link Systems Inc.が提供するDeco BE68には、OSコマンドインジェクションの脆弱性が存在します。",
-    "published": "2026-12-04T02:00:00Z",
-    "fetched": "2026-12-04T10:42:57.022089896Z",
-    "severity": "low",
-    "score": 18
-  },
-  {
-    "id": "bec446c3b121f36e2e726b7723fd54f5",
-    "source": "security-next",
-    "source_name": "Security NEXT",
-    "category": "news",
-    "title": "IBM「AIX」「PowerVM VIOS」に脆弱性 - 「クリティカル」2件",
-    "url": "https://www.security-next.com/193754",
-    "summary": "IBMのUNIX系OS「AIX」や仮想化環境における入出力機能を提供する「PowerVM Virtual I/O Server（VIOS）」に脆弱性が明らかとなった。同社は修正プログラムを提供している。",
-    "published": "2026-12-04T01:30:42Z",
-    "fetched": "2026-12-04T10:42:57.022089896Z",
-    "severity": "low",
-    "score": 21
-  },
-  {
-    "id": "12c06a30c2cd747cf20c95fc0ab14060",
-    "source": "bleeping",
-    "source_name": "Bleeping Computer",
-    "category": "news",
-    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-    "published": "2026-12-04T01:08:48Z",
-    "fetched": "2026-12-04T10:42:57.022089896Z",
-    "tags": [
-      "breach"
-    ],
-    "severity": "medium",
-    "score": 42
   }
 ]

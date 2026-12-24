@@ -1,5 +1,968 @@
 [
   {
+    "id": "ca1cbde94959fea6ba988580161bccae",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "published": "2026-12-23T13:54:39Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce",
+      "breach"
+    ],
+    "severity": "high",
+    "score": 72
+  },
+  {
+    "id": "5d6396e3693f90fa2463e4de08796377",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "published": "2026-12-23T09:34:17Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "actively-exploited",
+      "0day"
+    ],
+    "severity": "high",
+    "score": 67
+  },
+  {
+    "id": "ba0234d73313c5e5274a9c344458d714",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-15504 — The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15504",
+    "summary": "The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 5.0.1 via the woo_invoice_font_download_ajax function. This is due to insufficient file type validation that only blocks .zip files and lack of capability checks on the AJAX handler. This makes it possible for authenticated attackers, with subscriber-level access and above, to upload files that may be executable, which makes remote code execution possible. The required nonce can be obtained by any authenticated user from the My Account Orders page, and the default .htaccess protection can be bypassed by uploading a malicious .htaccess file first.",
+    "published": "2026-12-23T07:18:09.06Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce",
+      "wordpress",
+      "watch"
+    ],
+    "severity": "high",
+    "score": 70,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-15504"
+    ],
+    "epss": 0.00835,
+    "epss_percentile": 0.59643,
+    "cwe": [
+      "CWE-434"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "0c7f5d1cd13b41fef09f7b6d48aeb8fe",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-144413 — The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144413",
+    "summary": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without any capability check or ownership verification — when the target user has no stored `_wmep_email_*` user meta, allowing the attacker-controlled address to be appended to the `$to` recipient string passed to `wp_mail()`. The only protective gate is a WooCommerce lost-password nonce printed on the public unauthenticated form, which is not bound to any specific user and can therefore be scraped and replayed in a single request without any victim interaction. This makes it possible for unauthenticated attackers to inject their own email address into the `customer_reset_password` email flow — which has additional recipients enabled by default — receive the password-reset message containing the reset key, user ID, and login for any targeted account including administrators, and use it to reset that account's password and achieve full account takeover. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.",
+    "published": "2026-12-23T07:18:06.143Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "lpe",
+      "wordpress",
+      "watch",
+      "rce"
+    ],
+    "severity": "critical",
+    "score": 93,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-144413"
+    ],
+    "epss": 0.00434,
+    "epss_percentile": 0.39318,
+    "cwe": [
+      "CWE-269"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "cbcbd8e5602aaa9ba132bd4cff39dceb",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-158145 — A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. A…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158145",
+    "summary": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-23T05:19:59.06Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-158145"
+    ],
+    "epss": 0.03212,
+    "epss_percentile": 0.889,
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "0bb5e945853176f37e3f98c9880529cf",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-109451 — The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulne…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109451",
+    "summary": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 6.0.9 via the `ecv2_role_assign`, `ecv2_role_toggle_access`, and `ecv2_role_save` AJAX endpoints. This is due to the role-editor handlers authorizing solely on the plugin-defined `wpec_users` capability — without replicating the `admin_access` guard that the sibling user editor enforces in `wp_easycart_admin_user_table.php` — making `manage_options` or any equivalent administrative check entirely absent from these mutation paths. This makes it possible for authenticated attackers with WP EasyCart Store Manager-level access (a plugin-defined custom role that holds `wpec_users` but explicitly not `manage_options`) and above to escalate their privileges to EasyCart administrator by using `ecv2_role_assign` to move any user account into the built-in admin role (`role_id=1`, `admin_access=1`), or by using `ecv2_role_toggle_access` / `ecv2_role_save` to flip `admin_access` on any existing role. Exploitation is trivial for any Store Manager: the Users ▸ Roles screen is reachable with the `wpec_users` capability, and the required `wp-easycart-rolev2` nonce is emitted directly in the page HTML, meaning a single crafted POST request to `ecv2_role_assign` is sufficient to complete the escalation.",
+    "published": "2026-12-23T05:19:42.3Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "lpe",
+      "wordpress",
+      "watch",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 78,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-109451"
+    ],
+    "epss": 0.00689,
+    "epss_percentile": 0.54617,
+    "cwe": [
+      "CWE-269"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "56f9e783b40f26e8ddf4ad32bfd9a06f",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-118520 — The Bookster – Appointment Booking Management System plugin for WordPress is v…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118520",
+    "summary": "The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.3.0 via the '<any JSON key with sanitize_callback>' parameter parameter. This is due to missing allow-list validation of the attacker-supplied sanitize_callback key in QueryBuilder::sanitize_value() before passing it to call_user_func_array(). This makes it possible for authenticated attackers, with subscriber-level access and above, to execute code on the server. A subscriber-level user can satisfy the ownership precondition by first creating their own Bookster customer record via POST /wp-json/bookster/v1/as-customer/profile, after which no additional configuration or interaction is required.",
+    "published": "2026-12-23T03:18:18.357Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce",
+      "wordpress",
+      "watch"
+    ],
+    "severity": "high",
+    "score": 70,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-118520"
+    ],
+    "epss": 0.01027,
+    "epss_percentile": 0.65475,
+    "cwe": [
+      "CWE-434"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "9f02c5289ba3a36dca9d86c19f35df64",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-158315 — Cube is a semantic layer for building data applications. The legacy SQL planner …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158315",
+    "summary": "Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24 does not adequately validate query time-zone values before using them to generate SQL. An authenticated user can alter the generated SQL, potentially reading unauthorized data or disrupting service, depending on the data source and its permissions. Tesseract is not affected by this flaw. Version 1.4.5, 1.6.73, and 1.7.24 contain a fix.",
+    "published": "2026-12-23T00:19:03.29Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-158315"
+    ],
+    "epss": 0.00615,
+    "epss_percentile": 0.51146,
+    "cwe": [
+      "CWE-20",
+      "CWE-89"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "ed210f4ace74f8300192fd344c777f77",
+    "source": "cisa-kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "category": "vuln",
+    "title": "[KEV] CVE-2026-156442 — Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+    "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-26",
+    "published": "2026-12-23T00:00:00Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "kev",
+      "actively-exploited"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "quantum"
+    ],
+    "cves": [
+      "CVE-2026-156442"
+    ],
+    "epss": 0.00457,
+    "epss_percentile": 0.41259,
+    "cwe": [
+      "CWE-89"
+    ],
+    "product": "Quantum CatDV"
+  },
+  {
+    "id": "a4438337c96d27d5a5e43b64f76bfe57",
+    "source": "cisa-kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "category": "vuln",
+    "title": "[KEV] CVE-2026-156441 — Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+    "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-26",
+    "published": "2026-12-23T00:00:00Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "kev",
+      "actively-exploited"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "quantum"
+    ],
+    "cves": [
+      "CVE-2026-156441"
+    ],
+    "epss": 0.00817,
+    "epss_percentile": 0.59096,
+    "cwe": [
+      "CWE-306"
+    ],
+    "product": "Quantum CatDV"
+  },
+  {
+    "id": "fefbfe56c634a12213e3f6d98ade330f",
+    "source": "cisa-kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "category": "vuln",
+    "title": "[KEV] CVE-2026-125615 — Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+    "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-26",
+    "published": "2026-12-23T00:00:00Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "kev",
+      "actively-exploited"
+    ],
+    "severity": "critical",
+    "score": 93,
+    "vendors": [
+      "six"
+    ],
+    "cves": [
+      "CVE-2026-125615"
+    ],
+    "epss": 0.26413,
+    "epss_percentile": 0.98109,
+    "cwe": [
+      "CWE-78"
+    ],
+    "product": "Six Apart Movable Type"
+  },
+  {
+    "id": "c45db497e7478bfe0964a5b85f00ea92",
+    "source": "cisa-kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "category": "vuln",
+    "title": "[KEV] CVE-2026-144980 — Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+    "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-26",
+    "published": "2026-12-23T00:00:00Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "kev",
+      "actively-exploited"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "six"
+    ],
+    "cves": [
+      "CVE-2026-144980"
+    ],
+    "epss": 0.00759,
+    "epss_percentile": 0.5719,
+    "cwe": [
+      "CWE-203"
+    ],
+    "product": "Six Apart Movable Type"
+  },
+  {
+    "id": "da98c293bec09fff128c330942a1dd63",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-158298 — ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerab…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158298",
+    "summary": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients, can include $() or backtick command substitution to execute commands as the TTS process user.",
+    "published": "2026-12-22T23:18:41.493Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-158298"
+    ],
+    "epss": 0.03037,
+    "epss_percentile": 0.88273,
+    "cwe": [
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "b6059cca70f15ae2a525667052816fcb",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-158251 — Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injectio…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
+    "summary": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.",
+    "published": "2026-12-22T23:18:32.437Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-158251"
+    ],
+    "epss": 0.02375,
+    "epss_percentile": 0.8483,
+    "cwe": [
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "H",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "bc3aaa5a61d0c00d02f1d49cda951b6c",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-158243 — Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO:…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158243",
+    "summary": "Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server returning forged administrator JSON to reach the bundled Adminer database manager.",
+    "published": "2026-12-22T23:18:30.987Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "auth-bypass"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-158243"
+    ],
+    "epss": 0.00913,
+    "epss_percentile": 0.6204,
+    "cwe": [
+      "CWE-290"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "789aa77f178d19d2b3c0231f968c8412",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-158232 — Dawarich before 1.26.0 contains an insecure deserialization vulnerability that a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158232",
+    "summary": "Dawarich before 1.26.0 contains an insecure deserialization vulnerability that allows authenticated users to instantiate arbitrary Ruby classes by uploading import files parsed with bare Oj.load in object mode. Attackers can upload user archives or OwnTracks .rec files containing Oj ^o or ^c tagged JSON lines to achieve remote code execution through gadget chains in the background import worker.",
+    "published": "2026-12-22T23:18:27.58Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce",
+      "deserialization"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-158232"
+    ],
+    "epss": 0.01073,
+    "epss_percentile": 0.66813,
+    "cwe": [
+      "CWE-502"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "73ffd8b7b9f7fed95333fcdc1cadeeed",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-157164 — A vulnerability was found in usmannasir cyberpanel up to 1.9.1. Affected by this…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157164",
+    "summary": "A vulnerability was found in usmannasir cyberpanel up to 1.9.1. Affected by this issue is the function leaveSwarm of the file highAvailability/haManager.py of the component Cloud API. The manipulation of the argument commands results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-22T23:18:27.043Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-157164"
+    ],
+    "epss": 0.03012,
+    "epss_percentile": 0.88181,
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "H",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "885924607682a81ff974ec6e3907e9bb",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-158040 — Inclusion of functionality from an untrusted control sphere in the model loading…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158040",
+    "summary": "Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files.\n\n\n\nTo remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.",
+    "published": "2026-12-22T20:19:32.89Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-158040"
+    ],
+    "epss": 0.00837,
+    "epss_percentile": 0.59717,
+    "cwe": [
+      "CWE-470",
+      "CWE-829"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "8ca541b6808fddc3367c27934310e515",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-119016 — Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Dat…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119016",
+    "summary": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "published": "2026-12-22T19:18:08.13Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce",
+      "deserialization",
+      "adobe"
+    ],
+    "severity": "high",
+    "score": 75,
+    "vendors": [
+      "adobe"
+    ],
+    "cves": [
+      "CVE-2026-119016"
+    ],
+    "epss": 0.02035,
+    "epss_percentile": 0.82212,
+    "cwe": [
+      "CWE-502"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "09c03f8f553a1e6fd07142788e571be1",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-119015 — Adobe Experience Manager Forms is affected by an Improper Control of Generation …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015",
+    "summary": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "published": "2026-12-22T19:18:07.93Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce",
+      "adobe"
+    ],
+    "severity": "high",
+    "score": 75,
+    "vendors": [
+      "adobe"
+    ],
+    "cves": [
+      "CVE-2026-119015"
+    ],
+    "epss": 0.01146,
+    "epss_percentile": 0.68575,
+    "cwe": [
+      "CWE-94"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "67a87f14e9d5a7ea22e8a71af63a03aa",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.6 CRITICAL] CVE-2026-156447 — The file transfer service of Yealink Devices does not enforce path scope restric…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156447",
+    "summary": "The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read sensitive device information or overwrite files accessible within the privilege scope of the service process.",
+    "published": "2026-12-22T18:19:41.573Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-156447"
+    ],
+    "epss": 0.00342,
+    "epss_percentile": 0.29392,
+    "cwe": [
+      "CWE-22"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "A",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "4eaea9da0013a15ebf61205b0f996963",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-154895 — Authorization bypass through User-Controlled key vulnerability in Apache Syncope…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154895",
+    "summary": "Authorization bypass through User-Controlled key vulnerability in Apache Syncope.\n\n\n\nA delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an ExternalResource to a foreign-realm connector, bypassing Realm-based delegated administration restrictions.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0mod through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
+    "published": "2026-12-22T18:19:38.49Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "apache",
+      "watch",
+      "rce"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "apache"
+    ],
+    "cves": [
+      "CVE-2026-154895"
+    ],
+    "epss": 0.0057,
+    "epss_percentile": 0.48759,
+    "cwe": [
+      "CWE-639"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "810d8c7370ac3c1650c42996306312c3",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-121278 — Adobe Experience Manager is affected by an Improper Limitation of a Pathname to …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121278",
+    "summary": "Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "published": "2026-12-22T18:19:26.053Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce",
+      "path-traversal",
+      "adobe"
+    ],
+    "severity": "critical",
+    "score": 83,
+    "vendors": [
+      "adobe"
+    ],
+    "cves": [
+      "CVE-2026-121278"
+    ],
+    "epss": 0.013,
+    "epss_percentile": 0.72128,
+    "cwe": [
+      "CWE-22"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "34d5ac1868c3613c2ab1bc9cb2ded44a",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.2 HIGH] CVE-2026-102651 — DelphiMVCFramework is an open-source framework for building RESTful services, JS…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102651",
+    "summary": "DelphiMVCFramework is an open-source framework for building RESTful services, JSON-RPC APIs, web applications and MCP servers with Delphi. In versions 3.5.0-silicon-rc4 and earlier, the JWT middleware uses a publicly known signing secret when an application enables it without providing its own secret. An unauthenticated remote attacker can forge a token accepted by those deployments and impersonate users or assume their roles. The default is present in the middleware's convenience API as well as constructors. Version 3.5.0-silicon-rc5 fixes the issue.",
+    "published": "2026-12-22T18:19:20.57Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-102651"
+    ],
+    "epss": 0.00585,
+    "epss_percentile": 0.49611,
+    "cwe": [
+      "CWE-798"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "122ce676cebf4f8528138750b7d2df2f",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-7369 — PHP HR 13.7.9 contains an unrestricted file upload vulnerability in the profile_…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7369",
+    "summary": "PHP HR 13.7.9 contains an unrestricted file upload vulnerability in the profile_picture field of the team/edit_submit/{id} profile update endpoint, which does not validate the extension or content of uploaded files and stores them under media/employees/profile/ where the web server executes them. Authenticated low-privileged attackers can upload a PHP file as their profile picture and request its stored path to execute arbitrary code on the server.",
+    "published": "2026-12-22T17:19:16.717Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-7369"
+    ],
+    "epss": 0.00694,
+    "epss_percentile": 0.54777,
+    "cwe": [
+      "CWE-434"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "39d735104f21b19a6784e26dde4f8c8b",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-155820 — StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo f…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155820",
+    "summary": "StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo field of the guru/profile/update teacher profile endpoint, which does not validate the extension or content of uploaded files and stores them in a web-accessible location where the web server executes them. Authenticated attackers with a teacher account can upload a PHP file as their profile photo and request its stored path to execute arbitrary code on the server.",
+    "published": "2026-12-22T17:19:02.25Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-155820"
+    ],
+    "epss": 0.00694,
+    "epss_percentile": 0.54776,
+    "cwe": [
+      "CWE-434"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "70395690a31e24e993f14e2e0c861a0b",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-155264 — Tanium addressed an unauthorized code execution vulnerability in Reveal.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155264",
+    "summary": "Tanium addressed an unauthorized code execution vulnerability in Reveal.",
+    "published": "2026-12-22T17:18:54.04Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-155264"
+    ],
+    "epss": 0.01123,
+    "epss_percentile": 0.68051,
+    "cwe": [
+      "CWE-78",
+      "CWE-95"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "53c04369dea000ab1fa56a2d0808dd38",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-144297 — CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe R…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144297",
+    "summary": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') in Progress Sitefinity versions 4.0 and later prior to 14.4, 14.4.x through 14.4.8154, 15.0.x through 15.0.8236, 15.1.x through 15.1.8337, 15.2.x through 15.2.8444, 15.3.x through 15.3.8533, and 15.4.x through 15.4.8643 allows a remote authenticated attacker with low privileges to execute arbitrary code on the server, resulting in full compromise of confidentiality, integrity, and availability of affected installations.",
+    "published": "2026-12-22T17:18:47.65Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-144297"
+    ],
+    "epss": 0.00746,
+    "epss_percentile": 0.56718,
+    "cwe": [
+      "CWE-470"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "76f0eab2fc8aedc935e95501925ec36d",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-116655 — Tanium addressed a use-after-free vulnerability in Enforce Client Extension.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116655",
+    "summary": "Tanium addressed a use-after-free vulnerability in Enforce Client Extension.",
+    "published": "2026-12-22T17:18:37.697Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-116655"
+    ],
+    "epss": 0.00321,
+    "epss_percentile": 0.26743,
+    "cwe": [
+      "CWE-415",
+      "CWE-416"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "A",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "6d37f623ec111d127057476eac532331",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-156910 — A vulnerability has been found in Edimax IC-5150W, IC-5160GC, IC-7113W and IC-31…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156910",
+    "summary": "A vulnerability has been found in Edimax IC-5150W, IC-5160GC, IC-7113W and IC-3140W up to 3.10. This affects an unknown function of the file /camera-cgi/private/factory.cgi. The manipulation of the argument host leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "published": "2026-12-22T16:23:36.49Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-156910"
+    ],
+    "epss": 0.02265,
+    "epss_percentile": 0.8404,
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "6ab7f467bf2cc4137f9ee958808c014a",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-156546 — A flaw was found in the OpenStack meta-operator. The operator reconciles its nam…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546",
+    "summary": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authenticated user who holds only the standard edit or admin role in one project can create a matching resource there and cause the operator to rewrite cluster-wide role bindings and admission webhook configurations so that they point at the user's own project. This can disrupt the OpenStack control plane and allows the user to obtain permissions far beyond their project, up to full administrative control of the cluster.",
+    "published": "2026-12-22T16:23:35.1Z",
+    "fetched": "2026-12-24T01:36:50.621148739Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-156546"
+    ],
+    "epss": 0.00569,
+    "epss_percentile": 0.48695,
+    "cwe": [
+      "CWE-862"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
     "id": "68d6a9d6d6cf74a6205c844e24665816",
     "source": "nvd-recent",
     "source_name": "NVD CVE recent",
@@ -194,152 +1157,6 @@
     }
   },
   {
-    "id": "4c7325476f60509e984d77d47cd79665",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2021-48010 — find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability i…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-48010",
-    "summary": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.",
-    "published": "2026-12-22T11:18:28.12Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2021-48010"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0d7554e2b95468d24710df8ef9382dcf",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2020-37293 — Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37293",
-    "summary": "Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating system commands with Node.js process privileges.",
-    "published": "2026-12-22T11:18:27.77Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2020-37293"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Keymetrics vizion",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "4464c6e7ac7725be23eb8e90a58909ca",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2020-37292 — git-tags-remote before 1.0.4 contains an OS command injection vulnerability in t…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37292",
-    "summary": "git-tags-remote before 1.0.4 contains an OS command injection vulnerability in the lsRemoteTags() helper that allows attackers to execute commands by supplying a crafted repository argument to get() or latest(). Attackers can include shell metacharacters such as semicolons, backticks, or $() in the repository string passed to child_process.exec() to run operating system commands with Node.js process privileges.",
-    "published": "2026-12-22T11:18:27.37Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2020-37292"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "40ee5b4028703b6106da783fd88a75ed",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2019-25789 — node-wifi before 2.0.12 contains an OS command injection vulnerability that allo…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-25789",
-    "summary": "node-wifi before 2.0.12 contains an OS command injection vulnerability that allows attackers to execute operating system commands by supplying crafted ssid or password values to connect() or deleteConnection(). Attackers can close the quoted argument in nmcli, networksetup or netsh command strings run via child_process.exec() and append shell metacharacters to execute commands with Node.js process privileges.",
-    "published": "2026-12-22T11:18:25.317Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2019-25789"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "6472c76d326eae29c4b619aff1cfe809",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2019-25788 — wiki-plugin-datalog 0.1.0 before 0.1.6 contains an unauthenticated OS command in…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-25788",
-    "summary": "wiki-plugin-datalog 0.1.0 before 0.1.6 contains an unauthenticated OS command injection vulnerability in the GET /plugin/datalog/curl route in server/server.js. Attackers can send a url parameter containing a single quote followed by shell commands to execute commands with the wiki server process privileges.",
-    "published": "2026-12-22T11:18:24.877Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2019-25788"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
     "id": "55fc392181b149adecd48108138157a2",
     "source": "bleeping",
     "source_name": "Bleeping Computer",
@@ -356,386 +1173,6 @@
     "score": 67,
     "title_ja": "Apple が MobileBackup のゼロデイ脆弱性をパッチ。攻撃で悪用されている",
     "summary_ja": "Apple は、iOSデバイスに対する「非常に高度な」ターゲット攻撃で悪用されていた高セキュリティのゼロデイ脆弱性を修正するためのセキュリティ更新を公開しました。 [...]"
-  },
-  {
-    "id": "1952fcbb04a216c6443dacfe912a54b6",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-156494 — A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156494",
-    "summary": "A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap-based buffer overflow during Audio/Video Remote Control Profile (AVRCP) browsing response processing due to missing buffer size validation. Successful exploitation can crash the Bluetooth service, leading to a denial of service, or potentially allow arbitrary code execution.",
-    "published": "2026-12-22T07:18:20.027Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-156494"
-    ],
-    "epss": 0.00351,
-    "epss_percentile": 0.3043,
-    "cwe": [
-      "CWE-787"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "attack": {
-      "av": "A",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "83bb16d001eb9f26f6ea80c7b4c9385c",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-135115 — An **authentication bypass** issue has been found in the gensec_ncalrpc_update_i…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135115",
-    "summary": "An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal function in auth/gensec/ncalrpc.c of the local RPC authentication in the **Samba** package. Samba grants NT AUTHORITY\\SYSTEM when the caller’s Unix socket path is /root/ncalrpc_as_system. It records that path for a peer whose user id is the server’s own, and it leaves every other peer’s bind path unchanged. A low-privileged local attacker or user who can create a private mount namespace binds a socket at that path and connects to Samba’s local RPC socket. On an Active Directory domain controller, the directory then accepts that session’s reads, changes, and deletes. On a file server, the session can read local account password hashes and change local accounts, the registry, and share configuration. This discloses directory data and local account password hashes. The attacker can change or delete directory objects and, on a file server, local accounts, the registry, and share configuration. The attacker can make the directory unavailable, and can end current file-service client connections.",
-    "published": "2026-12-22T07:18:15.97Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-135115"
-    ],
-    "epss": 0.00241,
-    "epss_percentile": 0.15797,
-    "cwe": [
-      "CWE-287"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "product": "Samba",
-    "attack": {
-      "av": "L",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "1b2b39649c8202831ea2de7c07f4deaa",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-95466 — In ProcessReceiveSecurity of src/core/mac/mac.cpp, there is a possible authentic…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95466",
-    "summary": "In ProcessReceiveSecurity of src/core/mac/mac.cpp, there is a possible authentication bypass due to an insecure default all-zero Key Encryption Key (KEK) accepted for IEEE 802.15.4 KeyIdMode0 frames without checking whether commissioning is active or the KEK is set. This could lead to adjacent network escalation of privilege onto the Thread mesh with no additional execution privileges needed. User interaction is not needed for exploitation.",
-    "published": "2026-12-22T05:20:10.25Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-95466"
-    ],
-    "epss": 0.0024,
-    "epss_percentile": 0.15776,
-    "cwe": [
-      "CWE-1188"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "A",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "a1c646f586e3265a25b2b7301b473070",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-147724 — The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724",
-    "summary": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-side with ZipArchive::extractTo() into the web-served directory wp-content/uploads/bricksforge/models/{attachment_id}/ (which has no .htaccess or index.php guard). The plugin only CHECKS that one archive entry name contains '.glb'/'.gltf'; it then extracts ALL entries - arbitrary .php files included - without validating entry names or extensions. Separately, the Pro Forms upload routes /wp-json/bricksforge/v1/form_file_upload and /form_submit are gated only by a wp_rest nonce, which is exposed to unauthenticated visitors. Chaining both, an unauthenticated attacker submits a crafted ZIP (a dummy .glb plus a PHP webshell) through a public Pro Form whose file field accepts the 'zip' type; the file is added to the Media Library, add_attachment fires, unzip_model() extracts the webshell to a publicly reachable path, and requesting it yields remote code execution in the web-server context.",
-    "published": "2026-12-22T05:20:04.503Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-147724"
-    ],
-    "epss": 0.00962,
-    "epss_percentile": 0.63452,
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Bricksforge",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "85ca9a6c34dbc976f928e25f5abda6d9",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 10.0 CRITICAL] CVE-2026-156603 — A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B2024…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156603",
-    "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.",
-    "published": "2026-12-22T04:18:00.973Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156603"
-    ],
-    "epss": 0.03143,
-    "epss_percentile": 0.88631,
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "product": "TOTOLINK X6000R",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "f10577c4cd7208d7487f10f0b6ba0e78",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-157034 — MailEnable Standard, Professional, Enterprise and Enterprise Premium before 10.6…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157034",
-    "summary": "MailEnable Standard, Professional, Enterprise and Enterprise Premium before 10.63 contain a path traversal vulnerability in the Mondo WebMail interface allowing arbitrary file writes. Authenticated mailbox users can write files outside the intended directory on the server, which can lead to remote code execution.",
-    "published": "2026-12-22T03:18:03.313Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "rce",
-      "path-traversal"
-    ],
-    "severity": "high",
-    "score": 68,
-    "cves": [
-      "CVE-2026-157034"
-    ],
-    "epss": 0.01382,
-    "epss_percentile": 0.73698,
-    "cwe": [
-      "CWE-22"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "MailEnable",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "f9d0855eb3a3160117273fd246200219",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-157032 — OpenSign before 3.3.1 contains an improper restriction of excessive authenticati…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157032",
-    "summary": "OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.",
-    "published": "2026-12-22T03:18:02.9Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-157032"
-    ],
-    "epss": 0.00842,
-    "epss_percentile": 0.59767,
-    "cwe": [
-      "CWE-307"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "product": "OpenSign",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "c9f38e1542efa902c3e1dc5186fd4a2e",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-157027 — ViniPlay before 0.12.0 contains an OS command injection vulnerability in the GET…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157027",
-    "summary": "ViniPlay before 0.12.0 contains an OS command injection vulnerability in the GET /api/vod/duration route that allows authenticated non-admin users to execute commands by injecting shell syntax into the url parameter. Attackers can supply $(...) or backtick command substitution that is interpolated into an ffprobe command run via child_process.exec() to execute OS commands as the ViniPlay server process.",
-    "published": "2026-12-22T03:18:01.967Z",
-    "fetched": "2026-12-23T01:30:45.565043262Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-157027"
-    ],
-    "epss": 0.02659,
-    "epss_percentile": 0.86544,
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "ViniPlay",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "57c85ab8abccb4d7da3261d1567ad895",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.9 CRITICAL] CVE-2026-156591 — A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This af…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156591",
-    "summary": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remotely. The exploit is now public and may be used.",
-    "published": "2026-12-22T02:19:13.507Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156591"
-    ],
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "product": "DCS-1100",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "9856b7b5c4a50ccff8c17337cbcaa553",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 10.0 CRITICAL] CVE-2026-156590 — A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. A…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
-    "summary": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.",
-    "published": "2026-12-22T02:19:13.243Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156590"
-    ],
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "product": "DIR-868L",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "9caa9f0172f2da4b2d58a46a66ba831d",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 10.0 CRITICAL] CVE-2026-156588 — A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is t…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156588",
-    "summary": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
-    "published": "2026-12-22T01:18:08.493Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156588"
-    ],
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "product": "TRENDnet TEW-751DR",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "f39d9118d11dace3dc4933f26f9d3093",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-156583 — A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the f…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156583",
-    "summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used.",
-    "published": "2026-12-22T00:20:13.48Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156583"
-    ],
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "product": "TOTOLINK A3700R",
-    "attack": {
-      "av": "N",
-      "pr": "H",
-      "ui": "N"
-    }
   },
   {
     "id": "3c98702ca752299b1be4564c7e7c8612",
@@ -796,416 +1233,6 @@
       "CWE-89"
     ],
     "product": "Apple iOS and iPadOS"
-  },
-  {
-    "id": "09b7fc954627771f1f72d283413ac2cc",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.5 HIGH] CVE-2026-77437 — Kiwi TCMS is an open source test management system. In versions 16.1 and earlier…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77437",
-    "summary": "Kiwi TCMS is an open source test management system. In versions 16.1 and earlier, Kiwi TCMS API filters pass caller-supplied lookup criteria to the ORM without restricting them to fields the caller may see. Authenticated users with the relevant API permissions can infer sensitive values, including password hashes, from whether queries match even though the values are omitted from responses. Version 16.2 fixes the issue.",
-    "published": "2026-12-21T23:19:13.157Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-77437"
-    ],
-    "cwe": [
-      "CWE-200",
-      "CWE-943"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:N",
-    "product": "Kiwi TCMS",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "65a2256d8c59973450a7ccb7fd5a0c3e",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-70625 — Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70625",
-    "summary": "Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T13-35-10Z.4428, contains an insecure default initialization vulnerability in the backend authentication configuration that allows unauthenticated remote attackers to forge valid authentication tokens. When neither BACKEND_JWT_SECRET nor SECRET_KEY is set, the backend signs and verifies JWTs with a built-in secret that is published in the project's public source code, and the instance starts with only a log warning. The vendor's standalone Docker example ships with SECRET_KEY commented out. An attacker who knows a valid user ID or base ID can sign a token with the public secret to impersonate that user, including an instance administrator, or to obtain owner permissions on that base, allowing them to read, modify, and delete its data.",
-    "published": "2026-12-21T21:18:11.91Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "docker",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "vendors": [
-      "docker"
-    ],
-    "cves": [
-      "CVE-2026-70625"
-    ],
-    "cwe": [
-      "CWE-1188"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Teable self-hosted",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "307c4b264c7b47d08ef4bd34e6b8ac65",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-146849 — Anchore Enterprise before 6.4.0 contains an OS command injection vulnerability i…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146849",
-    "summary": "Anchore Enterprise before 6.4.0 contains an OS command injection vulnerability in the catalog service that fails to validate container registry response values. Authenticated users who can add images or create repository subscriptions can point to a malicious registry returning crafted manifest lists to execute commands as the catalog service user and access other accounts' data.",
-    "published": "2026-12-21T20:18:32.427Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-146849"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Anchore Enterprise",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "c4d56951440c58e34e5f0283747b464b",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-87751 — The WooCommerce Live Preview WordPress plugin before 3.0.0 does not validate the…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87751",
-    "summary": "The WooCommerce Live Preview WordPress plugin before 3.0.0 does not validate the type or extension of uploaded files before writing them to a publicly accessible directory, allowing unauthenticated users to upload arbitrary files, including PHP ones, and run code on the server. On hosts that prevent PHP execution in the uploads directory, the same flaw still allows arbitrary HTML and SVG files to be hosted on the site, leading to stored XSS.",
-    "published": "2026-12-21T19:19:11.54Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "wordpress",
-      "watch",
-      "rce",
-      "xss"
-    ],
-    "severity": "critical",
-    "score": 93,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-87751"
-    ],
-    "epss": 0.00342,
-    "epss_percentile": 0.29355,
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "WooCommerce Live Preview",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "1333144d0ac2a5d755606a03b02a1659",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-155815 — mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentica…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
-    "summary": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.",
-    "published": "2026-12-21T19:18:57.693Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "rce",
-      "docker"
-    ],
-    "severity": "high",
-    "score": 75,
-    "vendors": [
-      "docker"
-    ],
-    "cves": [
-      "CVE-2026-155815"
-    ],
-    "cwe": [
-      "CWE-306"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "21a35a32248168fe8564f883fe17261a",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-155389 — Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.8…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155389",
-    "summary": "Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.8, an unauthenticated LDAP Injection in app/server/fireshare/auth.py for the username field, allowing authentication bypass and directory enumeration. This issue has been patched in version 1.7.8.",
-    "published": "2026-12-21T18:19:58.05Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-155389"
-    ],
-    "cwe": [
-      "CWE-90"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Fireshare",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "8d4398bd881c94b35cc0093a1c5cb7df",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-156569 — Webmin through 2.680 contains an authentication bypass vulnerability in miniserv…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156569",
-    "summary": "Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.",
-    "published": "2026-12-21T15:38:38.493Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156569"
-    ],
-    "cwe": [
-      "CWE-287"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Webmin",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "fc72bfef61beced70ce0e2da4a182bd8",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-156555 — WGDashboard before 4.3.5 contains a race condition in the auth_req hook that sto…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156555",
-    "summary": "WGDashboard before 4.3.5 contains a race condition in the auth_req hook that stores API key validation in process-wide DashboardConfig.APIAccessed state, enabling authentication bypass. Unauthenticated attackers can send invalid login requests to POST /api/authenticate while a valid API key request runs concurrently, obtaining an administrator session.",
-    "published": "2026-12-21T15:38:35.49Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-156555"
-    ],
-    "cwe": [
-      "CWE-362"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "WGDashboard",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "6bb4328aa1b750430048bf0d8385a448",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-156554 — Daptin before 0.13.85 contains an authentication bypass vulnerability that allow…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156554",
-    "summary": "Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes.",
-    "published": "2026-12-21T15:38:35.267Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156554"
-    ],
-    "cwe": [
-      "CWE-1188"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Daptin",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "ceb58f8850adf4ccd9f51c7f6948150e",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-156537 — Guard Core before 3.13.0 contains an authentication bypass vulnerability in the …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156537",
-    "summary": "Guard Core before 3.13.0 contains an authentication bypass vulnerability in the require_auth and api_key_auth decorators because validate_auth_header accepts any Bearer or Basic prefixed value without validating credentials. Unauthenticated remote attackers can send arbitrary Bearer, Basic, or API-key header values to access protected endpoints in FastAPI Guard and other adapter applications.",
-    "published": "2026-12-21T15:38:33.637Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156537"
-    ],
-    "cwe": [
-      "CWE-287"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "product": "Guard Core",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "73f39293eec47f4047a67865dedc8166",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-156441 — Quantum CatDV Server before 10.8.1 does not properly restrict creation of user a…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-    "summary": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
-    "published": "2026-12-21T15:38:26.247Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "cves": [
-      "CVE-2026-156441"
-    ],
-    "epss": 0.00597,
-    "epss_percentile": 0.50124,
-    "cwe": [
-      "CWE-306"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "product": "Quantum CatDV Server",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "c7db0fb023b243606a23431c24f8b31d",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.6 CRITICAL] CVE-2026-156347 — A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The af…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347",
-    "summary": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.",
-    "published": "2026-12-21T15:38:22.393Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156347"
-    ],
-    "epss": 0.01892,
-    "epss_percentile": 0.80747,
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-    "product": "TOTOLINK A950RG",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "1e29b28e97623f8ff5b7a82ddbc829d4",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 10.0 CRITICAL] CVE-2026-156256 — A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256",
-    "summary": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-    "published": "2026-12-21T15:38:01.85Z",
-    "fetched": "2026-12-22T02:46:24.968235667Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-156256"
-    ],
-    "epss": 0.04158,
-    "epss_percentile": 0.91379,
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "product": "Linksys Velop LN1100",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
   },
   {
     "id": "5b091c5d0ed6d10cef5ab8a07f6ee699",
@@ -2107,673 +2134,5 @@
     ],
     "severity": "critical",
     "score": 85
-  },
-  {
-    "id": "eaf074490889c935e3063da57ce3aa95",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2022-32793 — Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-    "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "apple"
-    ],
-    "cves": [
-      "CVE-2022-32793"
-    ],
-    "epss": 0.0119,
-    "epss_percentile": 0.69458,
-    "cwe": [
-      "CWE-787"
-    ],
-    "product": "Apple Multiple Products"
-  },
-  {
-    "id": "163534ef0f2600ad048b655806ceccef",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2022-26771 — Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-    "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "apple"
-    ],
-    "cves": [
-      "CVE-2022-26771"
-    ],
-    "epss": 0.01104,
-    "epss_percentile": 0.6736,
-    "cwe": [
-      "CWE-787"
-    ],
-    "product": "Apple Multiple Products"
-  },
-  {
-    "id": "8751f6acf8fa436a1a589c28eb20f0c2",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2024-3157 — Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-    "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-30",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "chrome",
-      "microsoft",
-      "watch"
-    ],
-    "severity": "critical",
-    "score": 95,
-    "vendors": [
-      "google",
-      "chrome",
-      "microsoft"
-    ],
-    "cves": [
-      "CVE-2024-3157"
-    ],
-    "epss": 0.00857,
-    "epss_percentile": 0.60125,
-    "cwe": [
-      "CWE-787"
-    ],
-    "product": "Google Chromium"
-  },
-  {
-    "id": "db54b755f4b2bd14827d7a2fac7f65eb",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-120017 — SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-    "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "sap"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "sap"
-    ],
-    "cves": [
-      "CVE-2026-120017"
-    ],
-    "epss": 0.0044,
-    "epss_percentile": 0.39881,
-    "cwe": [
-      "CWE-347"
-    ],
-    "product": "SAP NetWeaver AS ABAP and ABAP Platform"
-  },
-  {
-    "id": "3597d6b2e423457df888575d12d5d300",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2025-29927 — Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-    "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.\nRequired: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "rce"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "vercel"
-    ],
-    "cves": [
-      "CVE-2025-29927"
-    ],
-    "epss": 0.99225,
-    "epss_percentile": 0.99937,
-    "cwe": [
-      "CWE-285"
-    ],
-    "product": "Vercel Next.js"
-  },
-  {
-    "id": "ff1bd30d5f1d2a63c12a6e53e54aa2ed",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-86934 — Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-    "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "claris"
-    ],
-    "cves": [
-      "CVE-2026-86934"
-    ],
-    "epss": 0.00315,
-    "epss_percentile": 0.261,
-    "cwe": [
-      "CWE-693"
-    ],
-    "product": "Claris FileMaker Server"
-  },
-  {
-    "id": "a2a5af4f12b8efee2f9cb6c8c86c24c4",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-58072 — Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-    "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "rce",
-      "path-traversal"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "veeam"
-    ],
-    "cves": [
-      "CVE-2026-58072"
-    ],
-    "epss": 0.00474,
-    "epss_percentile": 0.42537,
-    "cwe": [
-      "CWE-22"
-    ],
-    "product": "Veeam Service Provider Console"
-  },
-  {
-    "id": "07787a4122ac33a67a8d33ae60c9d719",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-58073 — Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-    "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "auth-bypass"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "veeam"
-    ],
-    "cves": [
-      "CVE-2026-58073"
-    ],
-    "epss": 0.00317,
-    "epss_percentile": 0.26279,
-    "cwe": [
-      "CWE-288"
-    ],
-    "product": "Veeam Service Provider Console"
-  },
-  {
-    "id": "19b2ef39d0ab15a4355d3860b492f531",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-41225 — F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-    "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "f5"
-    ],
-    "cves": [
-      "CVE-2026-41225"
-    ],
-    "epss": 0.00367,
-    "epss_percentile": 0.32401,
-    "cwe": [
-      "CWE-648"
-    ],
-    "product": "F5 BIG-IP"
-  },
-  {
-    "id": "e387530ca2c4f689e2dc9946fd7847c3",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2025-54249 — Adobe Experience Manager: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-    "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-30",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "adobe"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "adobe"
-    ],
-    "cves": [
-      "CVE-2025-54249"
-    ],
-    "epss": 0.02248,
-    "epss_percentile": 0.83772,
-    "cwe": [
-      "CWE-918"
-    ],
-    "product": "Adobe Experience Manager"
-  },
-  {
-    "id": "ea46a869a7ea4d57673f2390458a96e9",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2025-4576 — Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "xss"
-    ],
-    "severity": "critical",
-    "score": 93,
-    "vendors": [
-      "liferay"
-    ],
-    "cves": [
-      "CVE-2025-4576"
-    ],
-    "epss": 0.00648,
-    "epss_percentile": 0.52672,
-    "cwe": [
-      "CWE-79"
-    ],
-    "product": "Liferay Portal and DXP"
-  },
-  {
-    "id": "f8bb57807f2d123d3eefedc1a21bbaec",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2025-4123 — Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-    "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-30",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "xss",
-      "path-traversal"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "grafana"
-    ],
-    "cves": [
-      "CVE-2025-4123"
-    ],
-    "epss": 0.97396,
-    "epss_percentile": 0.99898,
-    "cwe": [
-      "CWE-79",
-      "CWE-601"
-    ],
-    "product": "Grafana"
-  },
-  {
-    "id": "d9f8933d50df8d0252272e018d17c621",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2025-4388 — Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "xss"
-    ],
-    "severity": "critical",
-    "score": 93,
-    "vendors": [
-      "liferay"
-    ],
-    "cves": [
-      "CVE-2025-4388"
-    ],
-    "epss": 0.03895,
-    "epss_percentile": 0.90748,
-    "cwe": [
-      "CWE-79"
-    ],
-    "product": "Liferay Portal and DXP"
-  },
-  {
-    "id": "88be314655e61fdaba6d5d4f700659fb",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2025-46337 — ADOdb ADOdb: ADOdb SQL Injection Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-    "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "postgres",
-      "sqli"
-    ],
-    "severity": "critical",
-    "score": 93,
-    "vendors": [
-      "adodb",
-      "postgres"
-    ],
-    "cves": [
-      "CVE-2025-46337"
-    ],
-    "epss": 0.00771,
-    "epss_percentile": 0.57396,
-    "cwe": [
-      "CWE-89"
-    ],
-    "product": "ADOdb"
-  },
-  {
-    "id": "0e8846c27b5eae679e7515dbce1a190b",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2024-38474 — Apache HTTP Server: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-    "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "apache",
-      "watch",
-      "rce"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "apache"
-    ],
-    "cves": [
-      "CVE-2024-38474"
-    ],
-    "epss": 0.02456,
-    "epss_percentile": 0.85204,
-    "cwe": [
-      "CWE-116"
-    ],
-    "product": "Apache HTTP Server"
-  },
-  {
-    "id": "916d096a4c7a77eff0cfeefafabeb4f4",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2024-25608 — Liferay Portal and DXP: Liferay Portal and DXP Open Redirect Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-    "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-30",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "liferay"
-    ],
-    "cves": [
-      "CVE-2024-25608"
-    ],
-    "epss": 0.00968,
-    "epss_percentile": 0.635,
-    "cwe": [
-      "CWE-601"
-    ],
-    "product": "Liferay Portal and DXP"
-  },
-  {
-    "id": "3d9acfe98a5f8dcae9c9a99732ea78dd",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2024-37152 — Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-    "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "vendors": [
-      "argo"
-    ],
-    "cves": [
-      "CVE-2024-37152"
-    ],
-    "epss": 0.02348,
-    "epss_percentile": 0.84501,
-    "cwe": [
-      "CWE-287",
-      "CWE-306"
-    ],
-    "product": "Argo Project Argo CD"
-  },
-  {
-    "id": "adb34aa8677a81606d20db88492fd3b7",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2023-45648 — Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-    "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "apache",
-      "watch"
-    ],
-    "severity": "critical",
-    "score": 95,
-    "vendors": [
-      "apache"
-    ],
-    "cves": [
-      "CVE-2023-45648"
-    ],
-    "epss": 0.05883,
-    "epss_percentile": 0.93535,
-    "cwe": [
-      "CWE-20"
-    ],
-    "product": "Apache Tomcat"
-  },
-  {
-    "id": "0df4f399597374a671dcc7ef4f4bcebb",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2022-0342 — Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-    "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "zyxel"
-    ],
-    "cves": [
-      "CVE-2022-0342"
-    ],
-    "epss": 0.94874,
-    "epss_percentile": 0.99861,
-    "cwe": [
-      "CWE-287"
-    ],
-    "product": "Zyxel Multiple Firewalls"
-  },
-  {
-    "id": "93b96eeea9a47b7257249bc76d8a75a3",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-142383 — Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-    "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "fortinet",
-      "watch",
-      "path-traversal"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "fortinet"
-    ],
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "epss": 0.02469,
-    "epss_percentile": 0.85287,
-    "cwe": [
-      "CWE-22"
-    ],
-    "product": "Fortinet FortiWeb"
-  },
-  {
-    "id": "553aadb3c1f0494f52f51238b845b16d",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-131524 — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-    "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "cisco",
-      "watch"
-    ],
-    "severity": "critical",
-    "score": 95,
-    "vendors": [
-      "cisco"
-    ],
-    "cves": [
-      "CVE-2026-131524"
-    ],
-    "cwe": [
-      "CWE-122"
-    ],
-    "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software"
-  },
-  {
-    "id": "fcb827c78e7919800e6d948ae69bf120",
-    "source": "cisa-kev",
-    "source_name": "CISA Known Exploited Vulnerabilities",
-    "category": "vuln",
-    "title": "[KEV] CVE-2026-145705 — Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-    "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-19",
-    "published": "2026-12-16T00:00:00Z",
-    "fetched": "2026-12-17T01:50:46.618973972Z",
-    "tags": [
-      "kev",
-      "actively-exploited",
-      "microsoft",
-      "watch"
-    ],
-    "severity": "critical",
-    "score": 100,
-    "vendors": [
-      "microsoft"
-    ],
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "epss": 0.76908,
-    "epss_percentile": 0.99562,
-    "cwe": [
-      "CWE-125"
-    ],
-    "product": "Microsoft Windows"
   }
 ]

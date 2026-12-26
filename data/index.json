@@ -1,5 +1,1026 @@
 [
   {
+    "id": "91e3d34341f55154a29cd8e5ab025bc0",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.9 HIGH] CVE-2026-111796 — SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111796",
+    "summary": "SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum component. The forum message \"site reference URL\" field (url_site) is not validated against a URL-scheme allowlist, so an anonymous visitor can submit a public forum post whose reference link uses the javascript: scheme. The stored value is rendered inside an HTML anchor href both on the public forum thread and in the private administration/moderation interface; when a visitor or an administrator clicks the link, attacker-controlled JavaScript executes in their browser session, enabling theft of the administrator session and actions performed with administrator privileges.",
+    "published": "2026-12-26T01:18:00.84Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "xss"
+    ],
+    "severity": "medium",
+    "score": 38,
+    "cves": [
+      "CVE-2026-111796"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:L",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "41f4924c22c0e504d9aafd1dcf920a12",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-103052 — In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
+    "summary": "In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to CVE-2026-90436. (CT-KIP is RSA's protocol for provisioning SecurID token material to end-user clients, and thus the ctkip-ws service is designed to face untrusted networks and requires no authentication by design.) The fixed versions are 8.9 P4, 8.8 P5, and 8.7 SP2 P8.",
+    "published": "2026-12-26T01:18:00.263Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "critical-cvss",
+      "rce"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-103052",
+      "CVE-2026-90436"
+    ],
+    "cwe": [
+      "CWE-290"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "eb4495ffe6d17356e39bc46b0bf0870b",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-150062 — Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hard…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
+    "summary": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system.",
+    "published": "2026-12-26T00:18:27.6Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "critical-cvss",
+      "auth-bypass"
+    ],
+    "severity": "high",
+    "score": 75,
+    "cves": [
+      "CVE-2026-150062"
+    ],
+    "cwe": [
+      "CWE-798"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "44262d803938ffe73e4cc4ceceb38b34",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-150061 — Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150061",
+    "summary": "Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the remote execution of any command on the system with administrator privileges.",
+    "published": "2026-12-26T00:18:27.417Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "critical-cvss"
+    ],
+    "severity": "medium",
+    "score": 45,
+    "cves": [
+      "CVE-2026-150061"
+    ],
+    "cwe": [
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "H",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "39f7960a622bc3a5c28cd517d7ad2559",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-124454 — KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF doc…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124454",
+    "summary": "KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free.",
+    "published": "2026-12-26T00:18:27.24Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-124454"
+    ],
+    "cwe": [
+      "CWE-416"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "8e322a9cf8b64fc6199c7d39bb7040fc",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.0 HIGH] CVE-2026-144715 — In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly caus…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144715",
+    "summary": "In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when a database entry contains an oversized long-term key (which might exist if the set-key privilege were used to created it).",
+    "published": "2026-12-25T23:18:13.85Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-144715"
+    ],
+    "cwe": [
+      "CWE-190"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "H",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "f0d2790b2bf497866394ac9d01fc61dc",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.6 CRITICAL] CVE-2026-108172 — Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization s…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108172",
+    "summary": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands.",
+    "published": "2026-12-25T23:18:12.17Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "critical-cvss",
+      "deserialization"
+    ],
+    "severity": "medium",
+    "score": 45,
+    "cves": [
+      "CVE-2026-108172"
+    ],
+    "cwe": [
+      "CWE-502"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "9fddc9f4ed190dc198cae055411e9d11",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.2 HIGH] CVE-2026-132820 — In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the pars…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132820",
+    "summary": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass.",
+    "published": "2026-12-25T20:18:18.783Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "auth-bypass"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-132820"
+    ],
+    "cwe": [
+      "CWE-295"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "8b1129c69db075d978ae14764e9e075c",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-160039 — The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes job…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160039",
+    "summary": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL.",
+    "published": "2026-12-25T18:18:59.153Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "postgres"
+    ],
+    "severity": "medium",
+    "score": 30,
+    "vendors": [
+      "postgres"
+    ],
+    "cves": [
+      "CVE-2026-160039"
+    ],
+    "cwe": [
+      "CWE-271"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "888d7dfd0884180d79fd213becd9ac9b",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-160025 — Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160025",
+    "summary": "Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphub control-plane API using a publicly known x-api-key shipped in config.ini. Attackers with code execution in a hosted application container can send the key to backup, compose-apps, scheduled-tasks and ports routes to deploy applications and alter host configuration.",
+    "published": "2026-12-25T16:18:30.233Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-160025"
+    ],
+    "cwe": [
+      "CWE-798"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "A",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "b9d3c65e4c7aa6eb435d24e73715141d",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-160024 — Websoft9 before 2.4.7 contains a missing authentication vulnerability in the app…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160024",
+    "summary": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon.",
+    "published": "2026-12-25T16:18:30.057Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "docker"
+    ],
+    "severity": "medium",
+    "score": 30,
+    "vendors": [
+      "docker"
+    ],
+    "cves": [
+      "CVE-2026-160024"
+    ],
+    "cwe": [
+      "CWE-306"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "A",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "5b6b8bc17857a3f19e67398845015ada",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-160023 — Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerabili…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160023",
+    "summary": "Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN local service that accepts null and file:// origins. Malicious web pages can send null-origin requests from sandboxed frames, read the ACN instance id from /health, and invoke the runBash operation via /rpc to execute commands as the user.",
+    "published": "2026-12-25T16:18:29.883Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-160023"
+    ],
+    "cwe": [
+      "CWE-942"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "830d6e858f8eb4ab59908e1f68313f30",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.3 HIGH] CVE-2026-160021 — Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyn…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160021",
+    "summary": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by matching jiraIssueId values globally. Attackers can connect a project to a Jira site they control, serve matching issue ids, and trigger POST /jira-sync/:projectId/sync to move victim tasks and read their descriptions and comments.",
+    "published": "2026-12-25T16:18:29.533Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-160021"
+    ],
+    "cwe": [
+      "CWE-639"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "22b927a3b08118f3337c5deb6245531a",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.2 HIGH] CVE-2026-160020 — ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160020",
+    "summary": "ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that allows sandboxed processes to redirect git metadata by modifying unprotected .git paths. Attackers can write .git/commondir, overwrite a worktree .git pointer, or rename .git to plant core.fsmonitor settings, aliases, or hooks that execute on the host.",
+    "published": "2026-12-25T16:18:29.35Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-160020"
+    ],
+    "cwe": [
+      "CWE-693"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "L",
+      "pr": "L",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "876a73d21bfe74f841df14b89cb8d36b",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+    "published": "2026-12-25T15:21:32Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 27
+  },
+  {
+    "id": "2832a46403ade83274219d00345252b5",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "テイクアウトサイトの一時保管ファイルから情報流出か - ココス",
+    "url": "https://www.security-next.com/194597",
+    "summary": "ファミリーレストランチェーンを展開するココスジャパンは、同社ウェブサイトにおいて顧客の個人情報が流出した可能性があることを明らかにした。",
+    "published": "2026-12-25T14:40:21Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "470f20efbc4216fe656c91be6c167f90",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-157153 — Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector l…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157153",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector leadconnector allows Cross Site Request Forgery.This issue affects LeadConnector: from n/a before 4.0.10.",
+    "published": "2026-12-25T14:19:03.34Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-157153"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "2b827858ef8e9bb4aed8696898f1fd7c",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-152531 — Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team Noptin…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152531",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team Noptin newsletter-optin-box allows Cross Site Request Forgery.This issue affects Noptin: from n/a before 4.5.2.",
+    "published": "2026-12-25T14:19:01.047Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-152531"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "c120a6d527f3bf3c9ce56c4ba17c2432",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-152469 — Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152469",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for WooCommerce woocommerce-abandoned-cart allows Cross Site Request Forgery.This issue affects Abandoned Cart Lite for WooCommerce: from n/a before 7.0.1.",
+    "published": "2026-12-25T14:19:00.48Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-152469"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "a0ea2a919a9463cde04166ef30e919e3",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "通販システムで個人情報が流出 - アニメイト",
+    "url": "https://www.security-next.com/194060",
+    "summary": "アニメイトは、通信販売のシステムが侵害され、個人情報を含むファイルが流出したことを明らかにした。",
+    "published": "2026-12-25T13:21:25Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "c15df6e00fea739de9a342d699ec9035",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-150905 — Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150905",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit allows Cross Site Request Forgery.This issue affects Thim Elementor Kit: from n/a before 1.5.2.",
+    "published": "2026-12-25T13:18:10.443Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-150905"
+    ],
+    "cwe": [
+      "CWE-352"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "3b5cf143feb4d68a649e371f14243ef1",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-159714 — In JetBrains Hub before 2026.3.2121 group synchronization identified Google Work…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159714",
+    "summary": "In JetBrains Hub before 2026.3.2121 group synchronization identified Google Workspace groups by name instead of ID, enabling privilege escalation.",
+    "published": "2026-12-25T12:19:40.897Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "lpe"
+    ],
+    "severity": "medium",
+    "score": 38,
+    "cves": [
+      "CVE-2026-159714"
+    ],
+    "cwe": [
+      "CWE-639"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "e4ab37a9844bc5f71fcbe5c90a655fb4",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス",
+    "url": "https://www.security-next.com/194269",
+    "summary": "名鉄観光サービスは、顧客向けに提供しているウェブシステムが侵害され、個人情報が流出した可能性があることを明らかにした。",
+    "published": "2026-12-25T11:43:20Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "dba39bbceb2418392c01c0d17b39eac9",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "PCショップの顧客情報が流出した可能性 - サードウェーブ",
+    "url": "https://www.security-next.com/194653",
+    "summary": "パソコン専門ショップ「ドスパラ」を運営するサードウェーブは、サイバー攻撃を受け、一部顧客情報が外部に流出した可能性があることを明らかにした。",
+    "published": "2026-12-25T11:23:51Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "f90fd55f9bedcc8f2c4c47b314af334e",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-159702 — TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 contain …",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159702",
+    "summary": "TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 contain a mass assignment privilege escalation vulnerability in the staff account form. Any authenticated staff member can post super_user=1 at the request top level to the onSave handler of /admin/users/account to become a super user.",
+    "published": "2026-12-25T11:18:03.847Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "lpe"
+    ],
+    "severity": "medium",
+    "score": 38,
+    "cves": [
+      "CVE-2026-159702"
+    ],
+    "cwe": [
+      "CWE-915"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "0c188702735226284c988ad0622aa88b",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-159701 — TastyIgniter ti-ext-api 4.0.0 before 4.6.6 contains a missing authorization vuln…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159701",
+    "summary": "TastyIgniter ti-ext-api 4.0.0 before 4.6.6 contains a missing authorization vulnerability in AbstractRepository::setModelAttributes() that allows authenticated staff to modify related records via nested relation writes. Attackers with only review management permissions can send a PATCH request to /api/reviews/{id} with a nested customer object to reset customer passwords and take over accounts, or nest a location object to modify locations outside their assignment.",
+    "published": "2026-12-25T11:18:03.67Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-159701"
+    ],
+    "cwe": [
+      "CWE-915"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "55b1c2c68c37494833c7cd632c2cfdd9",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.7 HIGH] CVE-2026-159700 — TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vuln…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159700",
+    "summary": "TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget that renders unescaped cell values as HTML. Authenticated customers can set their name to a script payload that executes when administrators view tables like coupon redemption history, allowing creation of super user accounts.",
+    "published": "2026-12-25T11:18:03.483Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "xss"
+    ],
+    "severity": "medium",
+    "score": 38,
+    "cves": [
+      "CVE-2026-159700"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "2a4e10dff05b0265e4a94416aba979a4",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-159697 — NocoBase @nocobase/plugin-file-manager before 2.2.65 contains an incorrect autho…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159697",
+    "summary": "NocoBase @nocobase/plugin-file-manager before 2.2.65 contains an incorrect authorization vulnerability in the attachments:create action that allows authenticated users to modify storage configuration via nested storage associations. Attackers with the default member role can supply updateAssociationValues=storage to rewrite the local storage documentRoot and rename mode, writing uploads to chosen paths and overwriting server modules for remote code execution.",
+    "published": "2026-12-25T11:18:02.863Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-159697"
+    ],
+    "cwe": [
+      "CWE-863"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "f0ee1d9a6bd282838d2ee4ccca8c1730",
+    "source": "sans-isc",
+    "source_name": "SANS Internet Storm Center",
+    "category": "news",
+    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+    "url": "https://isc.sans.edu/diary/rss/33654",
+    "summary": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+    "published": "2026-12-25T10:15:10Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30
+  },
+  {
+    "id": "aa880bdca82a9b29a3f94d572a23e46d",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "生徒の個人情報含む私物USBメモリを紛失 - 周南市",
+    "url": "https://www.security-next.com/194287",
+    "summary": "山口県周南市は、市内中学校において、生徒の個人情報などが保存されたUSBメモリが所在不明となっていることを明らかにした。",
+    "published": "2026-12-25T09:35:28Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "feecfeb8bcdbb557f7f55b26544e1dcc",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "開示文書の墨塗り処理で不備、異なる手順で発生 - つくば市",
+    "url": "https://www.security-next.com/194724",
+    "summary": "茨城県つくば市は、墨塗り処理に不備があるPDF文書を請求者へ開示したことを明らかにした。",
+    "published": "2026-12-25T09:33:44Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "1058baec32ceeb949e555ab310eeea97",
+    "source": "piyolog",
+    "source_name": "piyolog",
+    "category": "news",
+    "title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた",
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+    "summary": "2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含�...",
+    "published": "2026-12-25T08:37:26Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30
+  },
+  {
+    "id": "ae50fb715c8e7978c228f09ba0933f40",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "業務システムから取引先の個人情報が流出 - B.LEAGUE",
+    "url": "https://www.security-next.com/194719",
+    "summary": "ジャパン・プロフェッショナル・バスケットボールリーグ（B.LEAGUE）は、業務システムが不正アクセスを受け、個人情報が流出したことを明らかにした。",
+    "published": "2026-12-25T08:24:11Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "fb942059ee57a75065d6c5d3fa522a31",
+    "source": "piyolog",
+    "source_name": "piyolog",
+    "category": "news",
+    "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた",
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+    "summary": "2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp本家のリポジトリAutumn-27/ARTEXは12月24日時点で閲覧できず、10月8日の声明は開発者のプロ...",
+    "published": "2026-12-25T06:43:45Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "github",
+      "docker"
+    ],
+    "severity": "medium",
+    "score": 30,
+    "vendors": [
+      "github",
+      "docker"
+    ]
+  },
+  {
+    "id": "1832950ab9f9afff814451fbd657b3d8",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.1 HIGH] CVE-2026-159691 — Pages CMS through 2.1.8 contains an incorrect authorization vulnerability in the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159691",
+    "summary": "Pages CMS through 2.1.8 contains an incorrect authorization vulnerability in the files route settings branch that only checks for a linked GitHub username via assertGithubIdentity(). Invited collaborators who link any GitHub account can read and write the .pages.yml configuration using the installation token to widen their content, media and action permissions.",
+    "published": "2026-12-25T03:18:17.127Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "github"
+    ],
+    "severity": "medium",
+    "score": 30,
+    "vendors": [
+      "github"
+    ],
+    "cves": [
+      "CVE-2026-159691"
+    ],
+    "epss": 0.00426,
+    "epss_percentile": 0.38617,
+    "cwe": [
+      "CWE-863"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "9daaf8367670e70b55feaaef4f792efb",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.0 HIGH] CVE-2026-159645 — Huginn before 2026.12.25 contains an improper removal of sensitive information v…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159645",
+    "summary": "Huginn before 2026.12.25 contains an improper removal of sensitive information vulnerability in WebhookAgent#receive_web_request that copies Cookie and Authorization headers into event payloads. Authenticated attackers can create a GET-accepting WebhookAgent recording the Cookie header and lure an administrator to its URL, capturing their session cookie for account takeover.",
+    "published": "2026-12-25T03:18:15.717Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-159645"
+    ],
+    "epss": 0.0048,
+    "epss_percentile": 0.42968,
+    "cwe": [
+      "CWE-212"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "R"
+    }
+  },
+  {
+    "id": "f4cab502ef269ff801371281189bd4d2",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.9 CRITICAL] CVE-2026-159640 — Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640",
+    "summary": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.",
+    "published": "2026-12-25T03:18:14.733Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "critical-cvss",
+      "rce",
+      "path-traversal"
+    ],
+    "severity": "critical",
+    "score": 83,
+    "cves": [
+      "CVE-2026-159640"
+    ],
+    "epss": 0.03056,
+    "epss_percentile": 0.88366,
+    "cwe": [
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "49697706f9077b7a10683bf036761d6d",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.8 HIGH] CVE-2026-159635 — PGYER CodeFever before commit 2c86ec4 contains an OS command injection vulnerabi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159635",
+    "summary": "PGYER CodeFever before commit 2c86ec4 contains an OS command injection vulnerability in GitCommand::showTagCommit() that allows authenticated users with push permission to execute commands via unquoted tag names. Attackers can push a tag containing shell metacharacters and request the tagList API to run commands with the CodeFever application process privileges.",
+    "published": "2026-12-25T03:18:13.677Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "rce"
+    ],
+    "severity": "high",
+    "score": 60,
+    "cves": [
+      "CVE-2026-159635"
+    ],
+    "epss": 0.02801,
+    "epss_percentile": 0.873,
+    "cwe": [
+      "CWE-78"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "L",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "32045782816830b78ea285c5f1bc40ec",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.1 CRITICAL] CVE-2026-159629 — The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerabilit…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159629",
+    "summary": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can send Metadata PDUs or filestore requests with '../' or '..\\' file names to create, overwrite, rename, or delete files outside the configured root directory.",
+    "published": "2026-12-25T03:18:12.523Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "critical-cvss",
+      "path-traversal"
+    ],
+    "severity": "medium",
+    "score": 53,
+    "cves": [
+      "CVE-2026-159629"
+    ],
+    "epss": 0.00662,
+    "epss_percentile": 0.53387,
+    "cwe": [
+      "CWE-22"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "e6da81fd432f529998be885cda27f83c",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.2 HIGH] CVE-2026-159626 — HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_cre…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159626",
+    "summary": "HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_create_request_details() that serializes OCSP requests into a fixed-size buffer without length checks. Remote attackers can present a client certificate with an oversized serialNumber to a TLS frontend running do-ocsp-request, overflowing the heap and crashing the worker process.",
+    "published": "2026-12-25T03:18:11.91Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-159626"
+    ],
+    "epss": 0.00726,
+    "epss_percentile": 0.55962,
+    "cwe": [
+      "CWE-122"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "d5af919690730d09bc053802e10c7a87",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 8.2 HIGH] CVE-2026-159625 — Kamailio through 6.1.6 contains a stack-based buffer overflow vulnerability in i…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159625",
+    "summary": "Kamailio through 6.1.6 contains a stack-based buffer overflow vulnerability in imc_inv_callback() of the imc module that copies room URIs into 256-byte buffers without length checks. Remote attackers can send SIP MESSAGE requests to create a room with an overlong name via #create, then trigger a failed #invite to crash the SIP worker process.",
+    "published": "2026-12-25T03:18:11.727Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "medium",
+    "score": 30,
+    "cves": [
+      "CVE-2026-159625"
+    ],
+    "epss": 0.00729,
+    "epss_percentile": 0.56099,
+    "cwe": [
+      "CWE-121"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
+    "id": "2f89641d9ae5390aa88ba6807527c0a2",
+    "source": "jpcert-wr",
+    "source_name": "JPCERT/CC 全フィード",
+    "category": "advisory",
+    "title": "JVN: Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+    "url": "https://jvn.jp/jp/JVN42431444/",
+    "summary": "地方公共団体情報システム機構が提供するAndroidアプリ「JPKI利用者ソフト」には、入力リストによる制限が不十分な脆弱性が存在します。",
+    "published": "2026-12-25T03:00:00Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 18
+  },
+  {
+    "id": "38b1c40ce9062a27e5cd61b9c8a270d3",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "Dellのシステム更新管理ツールに深刻な脆弱性 - 修正版を提供",
+    "url": "https://www.security-next.com/194709",
+    "summary": "Dellが提供するシステム更新管理ツール「Dell System Update」に複数の深刻な脆弱性が明らかとなった。修正版が提供されている。",
+    "published": "2026-12-25T02:21:39Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
+    "id": "7a79e292c55ab6540bdcdd83544fcf61",
+    "source": "security-next",
+    "source_name": "Security NEXT",
+    "category": "news",
+    "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
+    "url": "https://www.security-next.com/194711",
+    "summary": "競輪の基幹システムである車両情報システムの一部サーバがサイバー攻撃を受けたことがわかった。競輪の開催や決済処理に影響が生じているほか、個人情報が流出した可能性もある。",
+    "published": "2026-12-25T01:50:31Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 21
+  },
+  {
     "id": "24eca7a88fd20c8df5f26b17edf16f02",
     "source": "nvd-recent",
     "source_name": "NVD CVE recent",
@@ -24,6 +1045,19 @@
       "pr": "N",
       "ui": "N"
     }
+  },
+  {
+    "id": "c03c16b38e8d310af16a76610fb1dd3a",
+    "source": "jpcert-wr",
+    "source_name": "JPCERT/CC 全フィード",
+    "category": "advisory",
+    "title": "JVN: Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU92356658/",
+    "summary": "フェンリル株式会社が提供するSleipnir Mobile for iPhone / iPadには、ユーザーインターフェースにおいて偽のアドレスバーなどを表示される脆弱性が存在します。",
+    "published": "2026-12-25T01:00:00Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "severity": "low",
+    "score": 18
   },
   {
     "id": "55ccdabdbe072f8083112f754a2a71dd",
@@ -4013,34 +5047,6 @@
     }
   },
   {
-    "id": "b2af8d8064630d5b3ef87327ead7f704",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-148811 — Cross-Site Request Forgery (CSRF) vulnerability in Apselo Authorsy authorsy allo…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148811",
-    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Apselo Authorsy authorsy allows Cross Site Request Forgery.This issue affects Authorsy: from n/a before 1.0.9.",
-    "published": "2026-12-23T13:18:11.55Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-148811"
-    ],
-    "epss": 0.00201,
-    "epss_percentile": 0.10042,
-    "cwe": [
-      "CWE-352"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "product": "Authorsy",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
     "id": "638cecb97939ee90f3683580033209ba",
     "source": "security-next",
     "source_name": "Security NEXT",
@@ -4052,34 +5058,6 @@
     "fetched": "2026-12-24T01:36:50.621148739Z",
     "severity": "low",
     "score": 21
-  },
-  {
-    "id": "ce79955883a0e61335c3b85c96f74b20",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-158714 — Magic before 24.5.15 contains an incorrect authorization vulnerability in the Hy…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158714",
-    "summary": "Magic before 24.5.15 contains an incorrect authorization vulnerability in the Hyperlambda sandbox whitelist that allows authenticated users to reach the magic system database through database connect slots. Attackers can rewrite a row in the scheduler's tasks table, which Scheduler.ExecuteTaskAsync() later evaluates with the whitelist skipped, executing unrestricted Hyperlambda with server authority.",
-    "published": "2026-12-23T12:18:19.74Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-158714"
-    ],
-    "epss": 0.00564,
-    "epss_percentile": 0.48455,
-    "cwe": [
-      "CWE-863"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Magic",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
   },
   {
     "id": "f18f07fbf8d930e803ab6869897e325c",
@@ -4175,65 +5153,6 @@
     "summary_ja": "ServiceNowは、そのAIプラットフォームにおける深刻度の高いゼロデイ脆弱性が脅威アクターによって実際の攻撃で悪用されていることについて、顧客にパッチの適用を呼びかけている。 [...]"
   },
   {
-    "id": "7b53b55652235a117d0ddcd5c573ffd2",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.2 HIGH] CVE-2026-133614 — Missing authentication for critical function vulnerability in Yordam Bilişim Te…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133614",
-    "summary": "Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Using Unpublished Interfaces or Functionality.\n\nThis issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.",
-    "published": "2026-12-23T09:18:08.927Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-133614"
-    ],
-    "epss": 0.00395,
-    "epss_percentile": 0.35622,
-    "cwe": [
-      "CWE-306"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
-    "product": "Yordam Medya Arşiv Yönetim Otomasyonu",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "a3525650647d3d1446c033a0a2083c1b",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-133008 — Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008",
-    "summary": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server.\n\nThis issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.",
-    "published": "2026-12-23T09:18:08.76Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss"
-    ],
-    "severity": "medium",
-    "score": 45,
-    "cves": [
-      "CVE-2026-133008"
-    ],
-    "epss": 0.00522,
-    "epss_percentile": 0.45884,
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Yordam Medya Arşiv Yönetim Otomasyonu",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
     "id": "f1ed9eaff552fbc978e4f095df4c19ed",
     "source": "bleeping",
     "source_name": "Bleeping Computer",
@@ -4262,422 +5181,6 @@
     "score": 30,
     "title_ja": "Wiresharkのプロセスメタデータキャプチャ、（Wed, Dec 23rd）",
     "summary_ja": "Wireshark には新しい機能：プロセスメタデータキャプチャが追加されました。"
-  },
-  {
-    "id": "68b7736ec2a3e51500c76411a01dd2f8",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-157122 — EFence developed by Thinking Software Technology has a SQL Injection vulnerabili…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157122",
-    "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
-    "published": "2026-12-23T08:20:06.667Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "sqli"
-    ],
-    "severity": "medium",
-    "score": 53,
-    "cves": [
-      "CVE-2026-157122"
-    ],
-    "epss": 0.00644,
-    "epss_percentile": 0.52642,
-    "cwe": [
-      "CWE-89"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "EFence",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "4ff64f03488b1601ef3a8d7f44f2fbc5",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-157121 — EFence developed by Thinking Software Technology has a SQL Injection vulnerabili…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157121",
-    "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
-    "published": "2026-12-23T08:20:06.493Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "sqli"
-    ],
-    "severity": "medium",
-    "score": 53,
-    "cves": [
-      "CVE-2026-157121"
-    ],
-    "epss": 0.00644,
-    "epss_percentile": 0.52642,
-    "cwe": [
-      "CWE-89"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "EFence",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "ba0234d73313c5e5274a9c344458d714",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-15504 — The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in a…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15504",
-    "summary": "The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 5.0.1 via the woo_invoice_font_download_ajax function. This is due to insufficient file type validation that only blocks .zip files and lack of capability checks on the AJAX handler. This makes it possible for authenticated attackers, with subscriber-level access and above, to upload files that may be executable, which makes remote code execution possible. The required nonce can be obtained by any authenticated user from the My Account Orders page, and the default .htaccess protection can be bypassed by uploading a malicious .htaccess file first.",
-    "published": "2026-12-23T07:18:09.06Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "rce",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "high",
-    "score": 70,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-15504"
-    ],
-    "epss": 0.00835,
-    "epss_percentile": 0.59643,
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Challan Pro",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0c7f5d1cd13b41fef09f7b6d48aeb8fe",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-144413 — The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144413",
-    "summary": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without any capability check or ownership verification — when the target user has no stored `_wmep_email_*` user meta, allowing the attacker-controlled address to be appended to the `$to` recipient string passed to `wp_mail()`. The only protective gate is a WooCommerce lost-password nonce printed on the public unauthenticated form, which is not bound to any specific user and can therefore be scraped and replayed in a single request without any victim interaction. This makes it possible for unauthenticated attackers to inject their own email address into the `customer_reset_password` email flow — which has additional recipients enabled by default — receive the password-reset message containing the reset key, user ID, and login for any targeted account including administrators, and use it to reset that account's password and achieve full account takeover. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.",
-    "published": "2026-12-23T07:18:06.143Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "lpe",
-      "wordpress",
-      "watch",
-      "rce"
-    ],
-    "severity": "critical",
-    "score": 93,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-144413"
-    ],
-    "epss": 0.00434,
-    "epss_percentile": 0.39318,
-    "cwe": [
-      "CWE-269"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "product": "WooCommerce Multiple Email Recipients",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "d3033ec7181de5a1eb866b7e591aa0d0",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-139968 — Movable Type contains a code injection vulnerability, which may allow a remote u…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-    "summary": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
-    "published": "2026-12-23T06:18:08.57Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss"
-    ],
-    "severity": "medium",
-    "score": 45,
-    "cves": [
-      "CVE-2026-139968"
-    ],
-    "epss": 0.01089,
-    "epss_percentile": 0.67232,
-    "cwe": [
-      "CWE-94"
-    ],
-    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Movable Type",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "cbcbd8e5602aaa9ba132bd4cff39dceb",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.9 CRITICAL] CVE-2026-158145 — A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. A…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158145",
-    "summary": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-    "published": "2026-12-23T05:19:59.06Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-158145"
-    ],
-    "epss": 0.03212,
-    "epss_percentile": 0.889,
-    "cwe": [
-      "CWE-77",
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "product": "Panabit Smart Application Gateway",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "45789aa4aa087cb3371ce745fd06817f",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-149718 — The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPr…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149718",
-    "summary": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The comment_post hook fires unconditionally after comment insertion regardless of moderation status, and the core comment logger is active by default, meaning any site with at least one post open to public comments is reachable without authentication.",
-    "published": "2026-12-23T05:19:55.737Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "deserialization",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 40,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-149718"
-    ],
-    "epss": 0.0113,
-    "epss_percentile": 0.68235,
-    "cwe": [
-      "CWE-502"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "e7fe3317a46f5b01b463cfde5224a288",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-147763 — The GiveWP – Donation Plugin and Fundraising Platform plugin for WordPress is …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147763",
-    "summary": "The GiveWP – Donation Plugin and Fundraising Platform plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 4.21.1 This is due to the `give_action=preview_email` endpoint reading the target `user_id` directly from the GET parameter in `Give_Email_Notification::preview_email_template_tags()` and passing it to `give_get_reset_password_url()` — which calls WordPress core's `get_password_reset_key()` for any user the requester names and echoes the resulting `wp-login.php?action=rp&key=...&login=<victim>` URL back in the preview HTML response — without any ownership or authorization check verifying that the requesting user has rights over the targeted account; `absint()` is applied to the parameter but only coerces it to an integer and does not restrict which user ID may be targeted. This makes it possible for authenticated attackers with GiveWP Manager-level access (the `manage_give_settings` capability) and above to supply an arbitrary `user_id` — such as `1` for an administrator — receive a cryptographically valid password reset URL in the response, and use it to set a new password and take over that administrator account. The endpoint is gated by the `manage_give_settings` capability and a `give-preview-email` nonce, but both are freely available to the GiveWP Manager custom role via the Give email settings page; that role intentionally lacks the `edit_users` and `promote_users` capabilities WordPress would normally require to act on another user's account. Successful exploitation gives the attacker control of a distinct, already-privileged administrator account; it does not promote the attacker's original account.",
-    "published": "2026-12-23T05:19:53.02Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "lpe",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 48,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-147763"
-    ],
-    "epss": 0.00716,
-    "epss_percentile": 0.55618,
-    "cwe": [
-      "CWE-269"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "GiveWP – Donation Plugin and Fundraising Platform",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "1ecfe73d34c7cb78459684ed7e51043f",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-147759 — The Post to Google My Business (Google Business Profile) plugin for WordPress is…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147759",
-    "summary": "The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.6.4 This is due to the process_bulk_action() function in the SubPostListAjaxSubscriber class not restricting deletions to subposts the user is authorized to delete — the handler's verify_request() gate only confirms the user can edit some attacker-supplied parent_id, but the loop then force-deletes every ID in post_ids[] without checking that each targeted subpost's post_parent matches that parent_id or that the user otherwise owns the subpost. This makes it possible for authenticated attackers, with contributor-level access and above, to delete arbitrary mbp-google-subposts records, including those belonging to administrators and other higher-privileged users.",
-    "published": "2026-12-23T05:19:52.81Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "wordpress",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 40,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-147759"
-    ],
-    "epss": 0.00675,
-    "epss_percentile": 0.54009,
-    "cwe": [
-      "CWE-862"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-    "product": "Post to Google My Business",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "ea7585cac44ad3e69a9a8c070029c077",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-147727 — The Modula Image Gallery – Photo Grid & Video Gallery plugin for WordPress is …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147727",
-    "summary": "The Modula Image Gallery – Photo Grid & Video Gallery plugin for WordPress is vulnerable to unauthorized file deletion in all versions up to, and including, 3.0.22 The vulnerability exists because the `maybe_delete_folder_import_source()` function's authorization gate — `Modula_Folder_Import_Path::authorize_import()` — fails to perform any ownership check on the user-supplied `file` parameter when the path resolves to NULL (an \"orphan\"), returning `true` unconditionally; this occurs because Modula crop derivatives recorded in `image_meta.resized_images` and image-optimizer derivatives such as `.webp` siblings are absent from the attachment catalog built by `resolve_folder_import_attachment()`, causing them to always resolve as orphans. This makes it possible for authenticated attackers with Author-level access and above to delete valid-image files under `wp-content/uploads` that belong to other users — specifically Modula crop derivatives and optimizer derivative files whose URLs are publicly advertised in srcset output — causing cross-user integrity and availability loss of site imagery. Exploitation requires the attacker to own or convert a gallery to Beta status to satisfy the `is_beta_gallery` permission callback on the `/modula/v2/gallery/{id}/upload/import-media-file` REST endpoint; files outside `wp-content/uploads`, including `wp-config.php`, and non-image files cannot be deleted due to the realpath confinement and `media_handle_sideload` image-validation check.",
-    "published": "2026-12-23T05:19:52.587Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "wordpress",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 40,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-147727"
-    ],
-    "epss": 0.00652,
-    "epss_percentile": 0.52992,
-    "cwe": [
-      "CWE-22"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-    "product": "Modula Image Gallery – Photo Grid & Video Gallery",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "856fbc73c05a8d64eea9663630549551",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-126718 — The Tablesome Table – Contact Form DB – WPForms, CF7, Gravity, Forminator, F…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126718",
-    "summary": "The Tablesome Table – Contact Form DB – WPForms, CF7, Gravity, Forminator, Fluent plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 1.3.0 This is due to the WP_User_Creation workflow action retrieving the role value directly from the attacker-controlled `wpforms[fields][<role_field_id>]` POST parameter and validating it only with `get_role()` — which merely confirms the role name exists on the site rather than restricting it to safe self-registration roles — before passing it to `wp_insert_user()`, with no `current_user_can()` check anywhere in the chain because the action is triggered from the public WPForms frontend submission hook `wpforms_process_entry_save`. This makes it possible for unauthenticated attackers to register a new account bearing the Administrator role, granting full site control including the `manage_options`, `edit_users`, `install_plugins`, and `unfiltered_html` capabilities. Exploitation requires a site administrator to have configured a Tablesome workflow with an 'Add New WP User' action where the role property mapping uses `source_type='trigger_source'` pointing to a field on a publicly accessible WPForms form. Successful exploitation causes the attacker's own account to receive the complete Administrator role.",
-    "published": "2026-12-23T05:19:45.47Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "lpe",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 48,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-126718"
-    ],
-    "epss": 0.0054,
-    "epss_percentile": 0.47015,
-    "cwe": [
-      "CWE-269"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "The Tablesome Table – Contact Form DB",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0bb5e945853176f37e3f98c9880529cf",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-109451 — The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulne…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109451",
-    "summary": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 6.0.9 via the `ecv2_role_assign`, `ecv2_role_toggle_access`, and `ecv2_role_save` AJAX endpoints. This is due to the role-editor handlers authorizing solely on the plugin-defined `wpec_users` capability — without replicating the `admin_access` guard that the sibling user editor enforces in `wp_easycart_admin_user_table.php` — making `manage_options` or any equivalent administrative check entirely absent from these mutation paths. This makes it possible for authenticated attackers with WP EasyCart Store Manager-level access (a plugin-defined custom role that holds `wpec_users` but explicitly not `manage_options`) and above to escalate their privileges to EasyCart administrator by using `ecv2_role_assign` to move any user account into the built-in admin role (`role_id=1`, `admin_access=1`), or by using `ecv2_role_toggle_access` / `ecv2_role_save` to flip `admin_access` on any existing role. Exploitation is trivial for any Store Manager: the Users ▸ Roles screen is reachable with the `wpec_users` capability, and the required `wp-easycart-rolev2` nonce is emitted directly in the page HTML, meaning a single crafted POST request to `ecv2_role_assign` is sufficient to complete the escalation.",
-    "published": "2026-12-23T05:19:42.3Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "lpe",
-      "wordpress",
-      "watch",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 78,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-109451"
-    ],
-    "epss": 0.00689,
-    "epss_percentile": 0.54617,
-    "cwe": [
-      "CWE-269"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "WP EasyCart",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
   },
   {
     "id": "f4ae2e43e12b7fdd01f59d8d73d0fac7",
@@ -4717,68 +5220,6 @@
     "fetched": "2026-12-24T01:36:50.621148739Z",
     "severity": "low",
     "score": 24
-  },
-  {
-    "id": "fae2e8c5633b523fd8bb1235b73aeae4",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-149704 — The Easy PayPal Events & Tickets plugin for WordPress is vulnerable to Cross-Sit…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149704",
-    "summary": "The Easy PayPal Events & Tickets plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including, 1.4.3. This is due to missing or incorrect nonce validation on the wpeevent_plugin_orders function. This makes it possible for unauthenticated attackers to permanently force-delete any post, page, or order by supplying an arbitrary post ID via a forged request via a forged request granted they can trick a site administrator into performing an action such as clicking on a link.",
-    "published": "2026-12-23T04:17:55.18Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "wordpress",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 40,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-149704"
-    ],
-    "epss": 0.00243,
-    "epss_percentile": 0.16155,
-    "cwe": [
-      "CWE-352"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
-    "product": "Easy PayPal Events & Tickets",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "1891c20066bc27924404207501e565b9",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-104482 — A web page that contains unusual WebGL content loaded into the GPU GLES render p…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104482",
-    "summary": "A web page that contains unusual WebGL content loaded into the GPU GLES render process can trigger an out-of-bounds write in the GPU DDK GLES user-space shared library.\n\n\n\nThe product writes data past the end, or before the beginning, of the intended buffer. This can result in corruption of data, a crash, or code execution.",
-    "published": "2026-12-23T04:17:50.007Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-104482"
-    ],
-    "epss": 0.00211,
-    "epss_percentile": 0.11662,
-    "cwe": [
-      "CWE-787"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
   },
   {
     "id": "52752938d44a3a4cd83394585d29a1af",
@@ -4840,69 +5281,6 @@
     "fetched": "2026-12-24T01:36:50.621148739Z",
     "severity": "low",
     "score": 21
-  },
-  {
-    "id": "c8fae37649c2395ed824343c66cab75a",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.6 HIGH] CVE-2026-158483 — llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerabil…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483",
-    "summary": "llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests placing crafted tensors at buffer ends so GGML_OP_DUP, GGML_OP_RMS_NORM, or GGML_OP_GET_ROWS access past the heap buffer, corrupting memory or crashing the server.",
-    "published": "2026-12-23T03:18:21.883Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-158483"
-    ],
-    "epss": 0.00555,
-    "epss_percentile": 0.47882,
-    "cwe": [
-      "CWE-1284"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "56f9e783b40f26e8ddf4ad32bfd9a06f",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-118520 — The Bookster – Appointment Booking Management System plugin for WordPress is v…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118520",
-    "summary": "The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.3.0 via the '<any JSON key with sanitize_callback>' parameter parameter. This is due to missing allow-list validation of the attacker-supplied sanitize_callback key in QueryBuilder::sanitize_value() before passing it to call_user_func_array(). This makes it possible for authenticated attackers, with subscriber-level access and above, to execute code on the server. A subscriber-level user can satisfy the ownership precondition by first creating their own Bookster customer record via POST /wp-json/bookster/v1/as-customer/profile, after which no additional configuration or interaction is required.",
-    "published": "2026-12-23T03:18:18.357Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "rce",
-      "wordpress",
-      "watch"
-    ],
-    "severity": "high",
-    "score": 70,
-    "vendors": [
-      "wordpress"
-    ],
-    "cves": [
-      "CVE-2026-118520"
-    ],
-    "epss": 0.01027,
-    "epss_percentile": 0.65475,
-    "cwe": [
-      "CWE-434"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "The Bookster – Appointment Booking Management System",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
   },
   {
     "id": "3da4d04596da5e92618c86e1955e4189",
@@ -4990,37 +5368,6 @@
     "score": 30
   },
   {
-    "id": "63f0902890c90ca0142b819022462f1a",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-140326 — CHI::Driver versions before 0.63 for Perl allow different keys to share a cache …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140326",
-    "summary": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nA key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key.\n\nWhere keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.",
-    "published": "2026-12-23T01:18:04.623Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss"
-    ],
-    "severity": "medium",
-    "score": 45,
-    "cves": [
-      "CVE-2026-140326"
-    ],
-    "epss": 0.00198,
-    "epss_percentile": 0.09573,
-    "cwe": [
-      "CWE-176"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "product": "CHI::Driver",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
     "id": "b19d3efe276b3129bd7ea9932e440470",
     "source": "piyolog",
     "source_name": "piyolog",
@@ -5032,98 +5379,6 @@
     "fetched": "2026-12-23T01:30:45.565043262Z",
     "severity": "medium",
     "score": 30
-  },
-  {
-    "id": "8a7da3fb7301961c9dbc022c614e49ca",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-158339 — NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158339",
-    "summary": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequences or absolute paths in Metadata PDU destination filenames to create or overwrite arbitrary files writable by the flight software process.",
-    "published": "2026-12-23T00:19:04.23Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "path-traversal"
-    ],
-    "severity": "medium",
-    "score": 53,
-    "cves": [
-      "CVE-2026-158339"
-    ],
-    "epss": 0.00736,
-    "epss_percentile": 0.56374,
-    "cwe": [
-      "CWE-22"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "product": "NASA F Prime",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "77d0001015e6c930df29ab7685accdd2",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-158335 — Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.1…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158335",
-    "summary": "Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.12.26, and 4.13.x before 4.13.2 contains an expression language injection vulnerability in PlanBasedAuthenticationHandler.canHandleSelectionRule() allowing plan managers to execute code. Users with API OWNER plan management rights can store SpEL selection rules invoking T(java.lang.Runtime).getRuntime().exec(), which the Gateway evaluates on any request, executing OS commands as the Gateway service account.",
-    "published": "2026-12-23T00:19:03.473Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-158335"
-    ],
-    "epss": 0.01031,
-    "epss_percentile": 0.65586,
-    "cwe": [
-      "CWE-917"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Gravitee API Management",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "9f02c5289ba3a36dca9d86c19f35df64",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-158315 — Cube is a semantic layer for building data applications. The legacy SQL planner …",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158315",
-    "summary": "Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24 does not adequately validate query time-zone values before using them to generate SQL. An authenticated user can alter the generated SQL, potentially reading unauthorized data or disrupting service, depending on the data source and its permissions. Tesseract is not affected by this flaw. Version 1.4.5, 1.6.73, and 1.7.24 contain a fix.",
-    "published": "2026-12-23T00:19:03.29Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-158315"
-    ],
-    "epss": 0.00615,
-    "epss_percentile": 0.51146,
-    "cwe": [
-      "CWE-20",
-      "CWE-89"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
-    "product": "Cube",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
   },
   {
     "id": "9c2753b306f39ea11cb62448c579bcad",
@@ -6018,193 +6273,6 @@
     "fetched": "2026-12-23T01:30:45.565043262Z",
     "severity": "low",
     "score": 21
-  },
-  {
-    "id": "da98c293bec09fff128c330942a1dd63",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-158298 — ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerab…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158298",
-    "summary": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients, can include $() or backtick command substitution to execute commands as the TTS process user.",
-    "published": "2026-12-22T23:18:41.493Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-158298"
-    ],
-    "epss": 0.03037,
-    "epss_percentile": 0.88273,
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "9477cef9ae6d4dfc81f5aa5257f020c9",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.3 CRITICAL] CVE-2026-158278 — Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerabil…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158278",
-    "summary": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that steals the editor's session and repo-scoped GitHub token.",
-    "published": "2026-12-22T23:18:37.67Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "xss",
-      "github"
-    ],
-    "severity": "medium",
-    "score": 53,
-    "vendors": [
-      "github"
-    ],
-    "cves": [
-      "CVE-2026-158278"
-    ],
-    "epss": 0.00474,
-    "epss_percentile": 0.42532,
-    "cwe": [
-      "CWE-79"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-    "product": "Outstatic",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "7c8b5da4fe5d7a5bb6c5473ebf315c92",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.3 CRITICAL] CVE-2026-158271 — rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cr…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158271",
-    "summary": "rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. Authenticated users can store Vue expressions in the login banner via PATCH /api/settings/banner/1, and unauthenticated attackers can craft /password/reset/{token} links to steal sign-in credentials and act within victim sessions.",
-    "published": "2026-12-22T23:18:36.217Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "xss"
-    ],
-    "severity": "medium",
-    "score": 53,
-    "cves": [
-      "CVE-2026-158271"
-    ],
-    "epss": 0.00527,
-    "epss_percentile": 0.46169,
-    "cwe": [
-      "CWE-1336"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-    "product": "rConfig Core",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "R"
-    }
-  },
-  {
-    "id": "85b3d64c8a2c0294ed8fba05c246352b",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-158256 — Tidewave for Rails 0.2.0 before 0.9.2 contains an insecure default configuration…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158256",
-    "summary": "Tidewave for Rails 0.2.0 before 0.9.2 contains an insecure default configuration that sets allow_remote_access to true, causing valid_client_ip? to skip loopback checks on REMOTE_ADDR. Unauthenticated network attackers can reach a Rails development server bound to a non-loopback interface and call Tidewave MCP tools like project_eval to execute arbitrary Ruby code.",
-    "published": "2026-12-22T23:18:33.35Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-158256"
-    ],
-    "epss": 0.00403,
-    "epss_percentile": 0.3643,
-    "cwe": [
-      "CWE-1188"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Tidewave for Rails",
-    "attack": {
-      "av": "A",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "b6059cca70f15ae2a525667052816fcb",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-158251 — Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injectio…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
-    "summary": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.",
-    "published": "2026-12-22T23:18:32.437Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-158251"
-    ],
-    "epss": 0.02375,
-    "epss_percentile": 0.8483,
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "product": "Proxmox VE",
-    "attack": {
-      "av": "N",
-      "pr": "H",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "97b64a7e1cf4ea04b629423de1fce273",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.2 HIGH] CVE-2026-158247 — OpenDeepWiki before 2.0.7 contains a missing authorization vulnerability in Repo…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158247",
-    "summary": "OpenDeepWiki before 2.0.7 contains a missing authorization vulnerability in RepositoryDocsService and RepositoryService handlers that look up repositories without checking the IsPublic flag or requesting user. Unauthenticated attackers can query the tree, docs, branches, and list endpoints to read private repository wikis, git URLs, and branches, and abuse /assign and incremental-update endpoints.",
-    "published": "2026-12-22T23:18:31.703Z",
-    "fetched": "2026-12-24T01:36:50.621148739Z",
-    "severity": "medium",
-    "score": 30,
-    "cves": [
-      "CVE-2026-158247"
-    ],
-    "epss": 0.00461,
-    "epss_percentile": 0.41585,
-    "cwe": [
-      "CWE-862"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
-    "product": "OpenDeepWiki",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
   },
   {
     "id": "a3042a86ada21064fc891ca44db4fb0e",
@@ -9747,6 +9815,30 @@
     "summary_ja": "米国サイバーセキュリティおよびインフラストラクチャセキュリティ庁（CISA）は、攻撃者がVMware vCenter ServerおよびONLYOFFICE Workspaceにおける2つの重大な脆弱性を活用し、認証なしでアクセスを取得し、任意のコマンドを実行していることを警告しています。 [...]"
   },
   {
+    "id": "2af48b5e0961f179a8458a7045e80192",
+    "source": "checkpoint",
+    "source_name": "Check Point Research",
+    "category": "research",
+    "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+    "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+    "summary": "Key Findings&#160; The Vulnerability&#160; CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to reach a built-in ASP.NET page. The attacker’s code runs while the server compiles that page, inside the w3wp.exe worker process.&#160; Microsoft fixed [&#8230;] The post One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS appeared first on Check Point Research.",
+    "published": "2026-12-16T15:07:30Z",
+    "fetched": "2026-12-26T01:25:43.406993205Z",
+    "tags": [
+      "microsoft",
+      "watch",
+      "path-traversal"
+    ],
+    "severity": "medium",
+    "score": 30,
+    "vendors": [
+      "microsoft"
+    ],
+    "cves": [
+      "CVE-2026-142748"
+    ]
+  },
+  {
     "id": "f1607a4cd947c9356f0ba44ddf414766",
     "source": "bleeping",
     "source_name": "Bleeping Computer",
@@ -10325,240 +10417,5 @@
     "vendors": [
       "cisco"
     ]
-  },
-  {
-    "id": "c577b06154158a010873925fbacbf582",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
-    "summary": "複数のAtlassian製品に脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "47f959a4307d388329d70bb8e25444b3",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
-    "summary": "PowerCMSにOSコマンドインジェクションの脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "2514b435bb35e3e9acd79458ab6e463d",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: 複数のMozilla製品に脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
-    "summary": "複数のMozilla製品に脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "tags": [
-      "firefox",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 46,
-    "vendors": [
-      "firefox"
-    ]
-  },
-  {
-    "id": "86009444341a73738a3b38df3dff8dd0",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
-    "summary": "複数のWatchGuard製品に脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "9b762b2b8e9647c9c560f013daab2f54",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: Google Chromeに複数の脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
-    "summary": "Google Chromeに複数の脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "tags": [
-      "chrome",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 46,
-    "vendors": [
-      "chrome"
-    ]
-  },
-  {
-    "id": "1c470db70e13ecce6c45e34990971ea0",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: 複数のIvanti製品に脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
-    "summary": "複数のIvanti製品に脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "tags": [
-      "ivanti",
-      "watch"
-    ],
-    "severity": "medium",
-    "score": 46,
-    "vendors": [
-      "ivanti"
-    ]
-  },
-  {
-    "id": "8d322258d7fec3eeda6db0df18a721b3",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: 複数のSAP製品に脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
-    "summary": "複数のSAP製品に脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "tags": [
-      "sap"
-    ],
-    "severity": "medium",
-    "score": 36,
-    "vendors": [
-      "sap"
-    ]
-  },
-  {
-    "id": "25c4dd5bbb4026c6c9334e8a172d2957",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
-    "summary": "ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "de39275561d7c7584ef29d2517a07481",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
-    "summary": "Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "a5dbe3d0def27e478730525735a9bb0b",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
-    "summary": "F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "cbf5e4de66927e2c118cbcc1d62fcf91",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
-    "summary": "JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "2c2c4c5c0cf7d0672ae788b25f2db257",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
-    "summary": "JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "40aeb882bd3425fd101c1639aa1ca4d8",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
-    "summary": ".NET Frameworkにリモートコード実行につながる脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "5fb446804123138feef99bf2c2c4b495",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: 複数のアドビ製品に脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
-    "summary": "複数のアドビ製品に脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "8692312bf649a3219dc06fb6bab9ca47",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
-    "summary": "複数のマイクロソフト製品に脆弱性",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
-  },
-  {
-    "id": "67ffb6ed635788b5f2d98ab170690c92",
-    "source": "jpcert-at",
-    "source_name": "JPCERT/CC 注意喚起",
-    "category": "advisory",
-    "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
-    "summary": "JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
-    "published": "2026-12-16T00:09:00Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "severity": "medium",
-    "score": 36
   }
 ]

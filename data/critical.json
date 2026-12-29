@@ -1,5 +1,56 @@
 [
   {
+    "id": "2048fd0b406b3ae5d114adf5b08c48f6",
+    "source": "bleeping",
+    "source_name": "Bleeping Computer",
+    "category": "news",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+    "published": "2026-12-28T19:59:35Z",
+    "fetched": "2026-12-29T03:48:50.545738219Z",
+    "tags": [
+      "0day"
+    ],
+    "severity": "high",
+    "score": 67
+  },
+  {
+    "id": "f2f4bb99decf08cc193e21c47ac1d4d6",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 10.0 CRITICAL] CVE-2026-160651 — sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kub…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+    "summary": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
+    "published": "2026-12-28T02:19:19.84Z",
+    "fetched": "2026-12-29T03:48:50.545738219Z",
+    "tags": [
+      "critical-cvss",
+      "auth-bypass",
+      "kubernetes"
+    ],
+    "severity": "high",
+    "score": 75,
+    "vendors": [
+      "kubernetes"
+    ],
+    "cves": [
+      "CVE-2026-160651"
+    ],
+    "epss": 0.01299,
+    "epss_percentile": 0.72109,
+    "cwe": [
+      "CWE-287"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
+    }
+  },
+  {
     "id": "6e847e97305e928c11322c570095336a",
     "source": "nvd-recent",
     "source_name": "NVD CVE recent",
@@ -119,6 +170,95 @@
       "pr": "L",
       "ui": "N"
     }
+  },
+  {
+    "id": "142a19881fee82706025d22118772e8f",
+    "source": "cisa-kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "category": "vuln",
+    "title": "[KEV] CVE-2026-152654 — SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-31",
+    "published": "2026-12-28T00:00:00Z",
+    "fetched": "2026-12-29T03:48:50.545738219Z",
+    "tags": [
+      "kev",
+      "actively-exploited",
+      "auth-bypass"
+    ],
+    "severity": "critical",
+    "score": 100,
+    "vendors": [
+      "sonicwall"
+    ],
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "epss": 0.01991,
+    "epss_percentile": 0.81857,
+    "cwe": [
+      "CWE-288"
+    ],
+    "product": "SonicWall SMA1000 Appliances"
+  },
+  {
+    "id": "dc8b88afe8a086efbcdadfd12ff028a0",
+    "source": "cisa-kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "category": "vuln",
+    "title": "[KEV] CVE-2026-139968 — Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+    "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-31",
+    "published": "2026-12-28T00:00:00Z",
+    "fetched": "2026-12-29T03:48:50.545738219Z",
+    "tags": [
+      "kev",
+      "actively-exploited"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "six"
+    ],
+    "cves": [
+      "CVE-2026-139968"
+    ],
+    "epss": 0.02231,
+    "epss_percentile": 0.83826,
+    "cwe": [
+      "CWE-94"
+    ],
+    "product": "Six Apart Movable Type"
+  },
+  {
+    "id": "1d0175db6428bf01d5fb00f6c8b9571f",
+    "source": "cisa-kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "category": "vuln",
+    "title": "[KEV] CVE-2026-155261 — Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+    "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.\nRequired: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\nDue: 2026-12-31",
+    "published": "2026-12-28T00:00:00Z",
+    "fetched": "2026-12-29T03:48:50.545738219Z",
+    "tags": [
+      "kev",
+      "actively-exploited"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "rocket"
+    ],
+    "cves": [
+      "CVE-2026-155261"
+    ],
+    "epss": 0.00584,
+    "epss_percentile": 0.49252,
+    "cwe": [
+      "CWE-306",
+      "CWE-441"
+    ],
+    "product": "Rocket Software Rocket Terminal Emulator"
   },
   {
     "id": "a7c802176fdd525d838f42794b153062",
@@ -494,6 +634,42 @@
       "av": "N",
       "pr": "N",
       "ui": "R"
+    }
+  },
+  {
+    "id": "ce23871256028e994b2d03cb7f666f3e",
+    "source": "nvd-recent",
+    "source_name": "NVD CVE recent",
+    "category": "vuln",
+    "title": "[CVSS 9.8 CRITICAL] CVE-2026-124824 — The IndyPress WordPress plugin through 1.1.0 does not properly validate the type…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124824",
+    "summary": "The IndyPress WordPress plugin through 1.1.0 does not properly validate the type and extension of uploaded files in an AJAX action available to unauthenticated users, allowing them to upload arbitrary files such as PHP and achieve remote code execution on sites running PHP versions below 8.0.",
+    "published": "2026-12-27T06:18:04.073Z",
+    "fetched": "2026-12-29T03:48:50.545738219Z",
+    "tags": [
+      "critical-cvss",
+      "rce",
+      "wordpress",
+      "watch"
+    ],
+    "severity": "critical",
+    "score": 85,
+    "vendors": [
+      "wordpress"
+    ],
+    "cves": [
+      "CVE-2026-124824"
+    ],
+    "epss": 0.00407,
+    "epss_percentile": 0.36489,
+    "cwe": [
+      "CWE-434"
+    ],
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "attack": {
+      "av": "N",
+      "pr": "N",
+      "ui": "N"
     }
   },
   {
@@ -1385,65 +1561,6 @@
     }
   },
   {
-    "id": "1bcfb43bb7cdde80b7c7f6b7d0af0f1f",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2026-128955 — Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Ove…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128955",
-    "summary": "Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code.",
-    "published": "2026-12-24T14:19:33.94Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-128955"
-    ],
-    "cwe": [
-      "CWE-121"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Dell System Update",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "5f8e930202df6317f04477ba2f62ecea",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.8 CRITICAL] CVE-2020-37295 — node-git-lib through 1.6.0 contains an OS command injection vulnerability in the…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295",
-    "summary": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.",
-    "published": "2026-12-24T14:19:32.363Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "critical-cvss",
-      "rce"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2020-37295"
-    ],
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
     "id": "a95abb5657c156526897cad67ec3204a",
     "source": "bleeping",
     "source_name": "Bleeping Computer",
@@ -1458,197 +1575,6 @@
     ],
     "severity": "high",
     "score": 67
-  },
-  {
-    "id": "cb20902188d573006a72c2da665368a9",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.1 HIGH] CVE-2026-159219 — dtSearch Engine before 2026.02 mishandles document parsing, aka a \"potentially c…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159219",
-    "summary": "dtSearch Engine before 2026.02 mishandles document parsing, aka a \"potentially critical issue.\" This is used in the dtSearch Engine developer SDK, dtSearch Desktop, dtSearch Network, dtSearch Web, and dtSearch Publish before 2026.02 (build 8873). It allows an attacker who can supply a document for indexing or conversion to cause a denial of service (process crash) or possibly execute arbitrary code.",
-    "published": "2026-12-24T04:18:04.11Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-159219"
-    ],
-    "epss": 0.00492,
-    "epss_percentile": 0.43851,
-    "cwe": [
-      "CWE-787"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "product": "dtSearch Engine",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "0e4a303e425a78cf0fb6f138afac604a",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.9 CRITICAL] CVE-2026-159194 — Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-su…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159194",
-    "summary": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.",
-    "published": "2026-12-24T01:18:07.42Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "critical-cvss",
-      "actively-exploited"
-    ],
-    "severity": "critical",
-    "score": 85,
-    "cves": [
-      "CVE-2026-159194"
-    ],
-    "epss": 0.0061,
-    "epss_percentile": 0.50903,
-    "cwe": [
-      "CWE-843"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
-    "product": "Forgejo",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "90109af5e7569970c70e2697d44fb4bc",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-159160 — Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulne…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
-    "summary": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatibilityCandidates() and stripBaseFromPath() validate as a public operation, while the root router dispatches them to authenticated handlers.",
-    "published": "2026-12-24T00:19:22.547Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "critical-cvss",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-159160"
-    ],
-    "epss": 0.00701,
-    "epss_percentile": 0.55124,
-    "cwe": [
-      "CWE-436"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "b0f445e7efe8438ecffaad6977090e28",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 9.1 CRITICAL] CVE-2026-159159 — libopenapi-validator before 0.16.3 contains an authentication bypass vulnerabili…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159",
-    "summary": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.",
-    "published": "2026-12-24T00:19:22.363Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "critical-cvss",
-      "auth-bypass"
-    ],
-    "severity": "high",
-    "score": 75,
-    "cves": [
-      "CVE-2026-159159"
-    ],
-    "epss": 0.00654,
-    "epss_percentile": 0.53123,
-    "cwe": [
-      "CWE-436"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "attack": {
-      "av": "N",
-      "pr": "N",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "e9504b88affc9d12d76be9eb9339d89c",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.3 HIGH] CVE-2026-159141 — FileGator 8.0.0-rc1 before 8.1.3 contains an authentication bypass vulnerability…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159141",
-    "summary": "FileGator 8.0.0-rc1 before 8.1.3 contains an authentication bypass vulnerability in Provider.fetch() that caches SQL user lookups under lowercased usernames without verifying the requested name. On case-sensitive databases like PostgreSQL, attackers can poison the cache with case-variant usernames to lock out accounts or hijack sessions through linked SSO sign-ins.",
-    "published": "2026-12-24T00:19:18.157Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "auth-bypass",
-      "postgres"
-    ],
-    "severity": "high",
-    "score": 60,
-    "vendors": [
-      "postgres"
-    ],
-    "cves": [
-      "CVE-2026-159141"
-    ],
-    "epss": 0.00632,
-    "epss_percentile": 0.52043,
-    "cwe": [
-      "CWE-178"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
-    "product": "FileGator",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
-  },
-  {
-    "id": "5220b5dcf191b34f6cdb1b57597d2916",
-    "source": "nvd-recent",
-    "source_name": "NVD CVE recent",
-    "category": "vuln",
-    "title": "[CVSS 8.8 HIGH] CVE-2026-159139 — Dagu before 2.29.0 contains an OS command injection vulnerability in internal/cm…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159139",
-    "summary": "Dagu before 2.29.0 contains an OS command injection vulnerability in internal/cmn/value/pipeline.go that allows operator-role attackers to execute commands by supplying command substitutions in expanded values. Attackers can pass backticks or $(...) in DAG parameters or step outputs evaluated by params[].eval and preconditions[].eval to run commands as the Dagu process.",
-    "published": "2026-12-24T00:19:17.737Z",
-    "fetched": "2026-12-25T01:30:02.451232337Z",
-    "tags": [
-      "rce"
-    ],
-    "severity": "high",
-    "score": 60,
-    "cves": [
-      "CVE-2026-159139"
-    ],
-    "epss": 0.02801,
-    "epss_percentile": 0.87295,
-    "cwe": [
-      "CWE-78"
-    ],
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "product": "Dagu",
-    "attack": {
-      "av": "N",
-      "pr": "L",
-      "ui": "N"
-    }
   },
   {
     "id": "ca1cbde94959fea6ba988580161bccae",
@@ -2741,46 +2667,5 @@
     ],
     "title_ja": "CISAがVMware vCenter Serverの重大な脆弱性の悪用を警告",
     "summary_ja": "米国サイバーセキュリティおよびインフラストラクチャセキュリティ庁（CISA）は、攻撃者がVMware vCenter ServerおよびONLYOFFICE Workspaceにおける2つの重大な脆弱性を活用し、認証なしでアクセスを取得し、任意のコマンドを実行していることを警告しています。 [...]"
-  },
-  {
-    "id": "8a8e9410c71796b81f0b30a360f7a70c",
-    "source": "bleeping",
-    "source_name": "Bleeping Computer",
-    "category": "news",
-    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-    "published": "2026-12-16T08:29:14Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "tags": [
-      "vmware",
-      "watch",
-      "auth-bypass",
-      "ransomware"
-    ],
-    "severity": "critical",
-    "score": 82,
-    "vendors": [
-      "vmware"
-    ],
-    "title_ja": "CISA：ランサムウェアグループが現在、VMware Toolsの認証回避脆弱性を悪用中",
-    "summary_ja": "アメリカのサイバーセキュリティおよびインフラセキュリティ機関（CISA）は、火曜日に、ランサムウェアグループがVMware Toolsの認証回避脆弱性を積極的に悪用していることを警告した。 [...]"
-  },
-  {
-    "id": "7fc725af735f8fbf0affef37b7eb513d",
-    "source": "krebs",
-    "source_name": "Krebs on Security",
-    "category": "news",
-    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-    "published": "2026-12-16T03:00:29Z",
-    "fetched": "2026-12-16T09:32:38.95104227Z",
-    "tags": [
-      "0day",
-      "breach"
-    ],
-    "severity": "critical",
-    "score": 85
   }
 ]
